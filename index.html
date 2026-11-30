@@ -160,7 +160,7 @@
   .nav-toggle-input:checked ~ .nav-inner .nav-toggle-bars::after{transform:translateY(-7px) rotate(-45deg);}
   .mobile-nav{max-height:0;overflow:hidden;transition:max-height .25s ease;display:flex;flex-direction:column;}
   @media(min-width:1040px){.mobile-nav{display:none;}}
-  .nav-toggle-input:checked ~ .mobile-nav{max-height:720px;padding-bottom:20px;}
+  .nav-toggle-input:checked ~ .mobile-nav{max-height:1200px;padding-bottom:20px;}
   .mobile-nav a{display:block;padding:12px 0;text-decoration:none;color:var(--schwarz);font-weight:600;font-size:.95rem;border-top:1px solid rgba(11,11,11,.1);}
   .mobile-nav a.btn{margin-top:16px;padding:12px 22px;border-top:none;color:var(--weiss);}
   .mobile-nav a.lang-switch{border-top:none;display:inline-flex;width:auto;align-self:flex-start;margin:4px 0 4px;padding:6px 14px;border:1px solid rgba(11,11,11,.25);border-radius:999px;font-size:.8rem;font-weight:600;color:var(--hbo-basis);}
@@ -266,7 +266,7 @@
 
   /* -------- Beweis -------- */
   .beweis{background:var(--hbo-dunkel);color:var(--weiss);}
-  .beweis .eyebrow{color:var(--hbo-hell);}
+  .beweis .eyebrow{color:var(--beton);}
   .beweis h2.headline{color:var(--weiss);margin-bottom:8px;}
 
   .beweis-grid{
@@ -279,7 +279,7 @@
     font-size:clamp(4.5rem, 13vw, 8rem);
     line-height:.9;color:var(--weiss);
   }
-  .beweis-label{font-size:1.05rem;font-weight:600;color:var(--hbo-hell);margin-top:12px;max-width:26ch;}
+  .beweis-label{font-size:1.05rem;font-weight:600;color:var(--beton);margin-top:12px;max-width:26ch;}
 
   /* -------- Zitat (elevated testimonial) -------- */
   .zitat{background:var(--beton);color:var(--schwarz);}
@@ -289,7 +289,15 @@
   @media(min-width:900px){
     .zitat .wrap{grid-template-columns:260px 1fr;gap:var(--sp-7);}
   }
-  .zitat-img img{width:100%;height:auto;display:block;}
+  .zitat-body{margin:0;}
+  @media(max-width:899px){.zitat-body{order:-1;}}
+  .zitat-body .eyebrow{color:var(--schwarz);display:block;margin-bottom:var(--sp-2);}
+  .zitat-body blockquote{margin:0;}
+  .zitat-fakten{margin:0;display:grid;grid-template-columns:1fr;gap:var(--sp-3);}
+  @media(min-width:600px) and (max-width:899px){.zitat-fakten{grid-template-columns:repeat(3,1fr);}}
+  .zitat-fakten div{display:flex;flex-direction:column;gap:6px;border-top:2px solid var(--hbo-dunkel);padding-top:var(--sp-2);}
+  .zitat-fakten dd{margin:0;order:1;font-family:var(--display);font-size:clamp(2.6rem, 6vw, 3.6rem);line-height:.95;color:var(--hbo-dunkel);}
+  .zitat-fakten dt{order:2;font-family:var(--body);font-weight:600;font-size:.95rem;color:var(--schwarz);}
   .zitat-mark{
     font-family:var(--display);color:var(--hbo-dunkel);
     font-size:clamp(2.75rem, 7vw, 4.5rem);line-height:1;display:block;margin-bottom:var(--sp-1);
@@ -508,6 +516,8 @@
   /* -------- Footer CTA -------- */
   .footer-cta{background:var(--hbo-basis);color:var(--weiss);text-align:left;}
   .footer-cta .headline{color:var(--weiss);margin-bottom:32px;}
+  .footer-cta-zitat{font-family:var(--body);font-weight:700;font-size:clamp(1.1rem, 2.2vw, 1.4rem);line-height:1.45;color:var(--weiss);max-width:52ch;margin:-8px 0 32px;}
+  .footer-cta-zitat span{display:block;margin-top:8px;font-weight:500;font-size:.9rem;color:var(--beton);}
   .footer-cta .btn{background:var(--weiss);border-color:var(--weiss);color:var(--hbo-dunkel);max-width:360px;}
   .footer-cta .btn:hover{background:transparent;color:var(--weiss);border-color:var(--weiss);}
 
@@ -668,6 +678,7 @@
             <div class="nav-drop-panel">
               <a href="fuer-einrichtungen.html"><strong>Pflegefachkräfte</strong><span>Für Kliniken und Pflegeeinrichtungen</span></a>
               <a href="ausbildung.html"><strong>Auszubildende</strong><span>Zum Beispiel Pflege, Handwerk, Logistik</span></a>
+              <a href="azubis-hotellerie-gastronomie.html"><strong>Hotellerie &amp; Gastronomie</strong><span>Auszubildende für Küche, Service und Hotel</span></a>
               <a href="physiotherapie.html"><strong>Physiotherapeuten</strong><span>Von den Philippinen für Ihre Einrichtung</span></a>
               <a href="mta.html"><strong>MTA</strong><span>Für Labor und Radiologie</span></a>
             </div>
@@ -707,6 +718,7 @@
     <span class="mobile-group">Arbeitgeber</span>
     <a href="fuer-einrichtungen.html" class="mobile-sub">Pflegefachkräfte</a>
     <a href="ausbildung.html" class="mobile-sub">Auszubildende</a>
+    <a href="azubis-hotellerie-gastronomie.html" class="mobile-sub">Hotellerie &amp; Gastronomie</a>
     <a href="physiotherapie.html" class="mobile-sub">Physiotherapeuten</a>
     <a href="mta.html" class="mobile-sub">MTA</a>
     <span class="mobile-group">Zukunftskräfte</span>
@@ -789,18 +801,21 @@
     </div>
   </section>
 
-  <!-- ZITAT (elevated testimonial) -->
-  <section class="zitat">
+  <!-- ZITAT: Kundenstimme Sana (bestätigt die Beweis-Zahlen direkt darüber) -->
+  <section class="zitat" aria-labelledby="zitat-sana">
     <div class="wrap">
-      <div class="zitat-img reveal">
-        <picture><source srcset="images/team-ivo.webp" type="image/webp"><img width="1049" height="1400" src="images/team-ivo.jpg" alt="Ivo Straßenburg, Geschäftsführer Heinz Personnel Solutions" loading="lazy"></picture>
-      </div>
-      <div class="zitat-body reveal">
-        <span class="zitat-mark">„</span>
-        <p class="zitat-text">Wir können Integrationsarbeit. Aber wir sind alle Menschen. Wenn es also einmal nicht passt, kümmern wir uns. Ohne Wenn und Aber, ohne zusätzliche Kosten.</p>
-        <p class="zitat-who">Ivo Straßenburg<span>Geschäftsführer, Heinz Personnel Solutions</span></p>
+      <dl class="zitat-fakten reveal">
+        <div><dt>Pflegefachkräfte bei Sana platziert</dt><dd>40+</dd></div>
+        <div><dt>sind geblieben</dt><dd>90%+</dd></div>
+        <div><dt>neue Pflegefachkräfte pro Jahr</dt><dd>5–10</dd></div>
+      </dl>
+      <figure class="zitat-body reveal">
+        <span class="eyebrow">Referenz · Sana Kliniken Berlin-Brandenburg</span>
+        <span class="zitat-mark" aria-hidden="true">„</span>
+        <blockquote id="zitat-sana"><p class="zitat-text">Seit fast 8&nbsp;Jahren verbindet uns eine erfolgreiche Zusammenarbeit mit Heinz. Über die Jahre ist daraus eine vertrauensvolle Partnerschaft entstanden, auf die wir gerne zurückblicken.</p></blockquote>
+        <figcaption class="zitat-who">Cathrin Stransky<span>Pflegedirektorin, Sana Klinikum Lichtenberg</span></figcaption>
         <p class="zitat-cta"><a href="kontakt.html">Selbst erleben. Jetzt Gespräch vereinbaren.</a></p>
-      </div>
+      </figure>
     </div>
   </section>
 
@@ -1111,6 +1126,7 @@
   <section class="footer-cta" id="kontakt">
     <div class="wrap">
       <h2 class="headline reveal">Der nächste Schritt.</h2>
+      <p class="footer-cta-zitat reveal">„Wir sind alle Menschen. Wenn es also einmal nicht passt, kümmern wir uns. Ohne Wenn und Aber, ohne zusätzliche Kosten.“<span>Ivo Straßenburg, Geschäftsführer</span></p>
       <a href="kontakt.html" class="btn btn--big reveal">Kennenlernen.</a>
     </div>
   </section>
@@ -1129,6 +1145,7 @@
         <h5>Arbeitgeber</h5>
         <a href="fuer-einrichtungen.html">Pflegefachkräfte</a>
         <a href="ausbildung.html">Auszubildende</a>
+        <a href="azubis-hotellerie-gastronomie.html">Hotellerie &amp; Gastronomie</a>
         <a href="physiotherapie.html">Physiotherapeuten</a>
         <a href="mta.html">MTA</a>
         <a href="pflegefachkraefte-berlin-brandenburg.html">Berlin &amp; Brandenburg</a>

@@ -130,7 +130,7 @@
   </url>
   <url>
     <loc>https://pflegekraftvermittlung.com/blog.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/blog.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/blog-en.html"/>
@@ -138,7 +138,7 @@
   </url>
   <url>
     <loc>https://pflegekraftvermittlung.com/blog-en.html</loc>
-    <lastmod>2026-11-16</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.5</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/blog.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/blog-en.html"/>
@@ -501,7 +501,7 @@
   </url>
   <url>
     <loc>https://pflegekraftvermittlung.com/physiotherapie.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/physiotherapie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/physiotherapie-en.html"/>
@@ -509,7 +509,7 @@
   </url>
   <url>
     <loc>https://pflegekraftvermittlung.com/physiotherapie-en.html</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/physiotherapie.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/physiotherapie-en.html"/>
@@ -530,5 +530,37 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/mta.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/mta-en.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://pflegekraftvermittlung.com/mta.html"/>
+  </url>
+  <url>
+    <loc>https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie.html"/>
+  </url>
+  <url>
+    <loc>https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie-en.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pflegekraftvermittlung.com/azubis-hotellerie-gastronomie.html"/>
+  </url>
+  <url>
+    <loc>https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland.html"/>
+  </url>
+  <url>
+    <loc>https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland-en.html</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.5</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://pflegekraftvermittlung.com/physiotherapeuten-aus-dem-ausland.html"/>
   </url>
 </urlset>

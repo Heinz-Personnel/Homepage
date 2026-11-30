@@ -82,6 +82,14 @@ Für Vergleiche `diff` verwenden. Commit und Push macht immer Ivo.
   Wie bei Physiotherapie: KEIN RAL-Gütezeichen und keine Pflege-Kennzahlen (92 %, 400+, 98 %) als MTA-Leistung, nur mit dem Hinweis,
   dass sie aus der Pflege stammen. Erlaubt ist der Grundsätze-Satz ("dieselben Grundsätze wie bei unseren Pflegefachkräften ...").
   Zahlung 50/50 und Garantie wie oben (nicht die abweichenden Formulierungen aus dem Briefing). Keine Telefonnummer auf diesen Seiten.
+- **Hotellerie und Gastronomie (seit 30.11.2026, `azubis-hotellerie-gastronomie(-en).html`):** eigene Azubi-Seite, DE für Betriebe,
+  EN für Bewerber:innen. Berufe als Beispiele: Köchin/Koch, Hotelfachleute, Fachleute für Restaurants und Veranstaltungsgastronomie,
+  Fachkraft für Gastronomie. Herkunft: Asien, zum Beispiel Indien und Philippinen. **Vietnam NICHT nennen** (Entscheidung Ivo, 30.11.2026).
+  Es gelten alle Azubi-Regeln oben (B2, 3 bis 6 Monate, kein Siegel, keine 92 %). Keine Telefonnummer und keine Kontaktadressen aus dem
+  Drive-Briefing (heinz-personal.de o. Ä. sind falsch). "Jetzt bewerben" auf der EN-Seite geht wie auf `ausbildung-bewerbung` an recruiting@hpstalent.de.
+- **Physiotherapie (Stand 30.11.2026):** nur Philippinen, ca. 6 Monate bis zur Einreise mit A2, B2 für die Berufserlaubnis, Einsatz vor der
+  Erlaubnis nur "im Einzelfall". Kein RAL-Gütezeichen, keine Pflege-Kennzahlen als Physio-Leistung, **kein Preismodell / keine 50/50 auf
+  Physio-Seiten** (Entscheidung Ivo). Keine "WHO-Richtlinien", "100 % Ethik", "0 % Risiko". Seiten sind seit 30.11.2026 indexierbar.
 - **Offizielle Schreibweise:** Gütezeichen „Faire Anwerbung Pflege Deutschland" (auch auf Englisch, nie übersetzen).
 - Kunden (Auswahl): Sana Kliniken, Diakonie, Helios, AWO, DRK, Main-Kinzig-Kliniken
 - Partner: Lingoda, Ankaadia, Akademie der Gesundheit Berlin/Brandenburg, GAPA
@@ -93,7 +101,7 @@ Für Vergleiche `diff` verwenden. Commit und Push macht immer Ivo.
   Inhaltliche Änderungen immer in **beiden** Sprachen.
 - **Hauptseiten:** `index`, `fuer-einrichtungen` (Für Arbeitgeber), `ausbildung` (Ausbildung für Betriebe),
   `physiotherapie` (DE für Einrichtungen, EN für Fachkräfte), `mta` (DE für Einrichtungen, EN für Fachkräfte),
-  `fuer-fachkraefte`, `ueber-uns`, `blog` + `blog-post-1` bis `blog-post-15`, `soziale-verantwortung-faire-anwerbung`, `scholarship-pflegestudierende-philippinen`, `faq`, `downloads`, `presse`,
+  `azubis-hotellerie-gastronomie` (DE für Betriebe, EN für Bewerber:innen), `fuer-fachkraefte`, `ueber-uns`, `blog` + `blog-post-1` bis `blog-post-15` + `physiotherapeuten-aus-dem-ausland`, `soziale-verantwortung-faire-anwerbung`, `scholarship-pflegestudierende-philippinen`, `faq`, `downloads`, `presse`,
   `kontakt`, `impressum`, `datenschutz`, `beschwerdeformular`.
 - **Navigation** steht in **jeder** HTML-Datei dreimal: `.nav-links` (Desktop), `.mobile-nav` und im Footer.
   Footer (5 Spalten, gleiche Gliederung wie oben): Logo + Kontakt · Arbeitgeber · Zukunftskräfte (inkl. "Stelle wechseln")
@@ -102,10 +110,10 @@ Für Vergleiche `diff` verwenden. Commit und Push macht immer Ivo.
   Oben genau 4 Punkte: **Arbeitgeber ▾** · **Zukunftskräfte ▾** · Team · **Hintergründe ▾** (EN: Employers ▾ · Talent ▾ · Team · Insights ▾).
   Hintergründe ist ebenfalls ein Aufklappmenü `.nav-drop` mit "Blog" (`blog`) und "Soziale Verantwortung" (`soziale-verantwortung-faire-anwerbung`, eine eigene Seite, kein Blogartikel; Entscheidung Ivo, 17.11.2026). Im Footer stehen beide Links in der Spalte "Heinz".
   Beide sind Aufklappmenüs `.nav-drop` mit je "Pflegefachkräfte" und "Auszubildende":
-  Arbeitgeber → `fuer-einrichtungen` / `ausbildung` / `physiotherapie` / `mta` (Entscheidung Ivo, 18.11.2026: Physiotherapeuten
+  Arbeitgeber → `fuer-einrichtungen` / `ausbildung` / `azubis-hotellerie-gastronomie` ("Hotellerie & Gastronomie", seit 30.11.2026) / `physiotherapie` / `mta` (Entscheidung Ivo, 18.11.2026: Physiotherapeuten
   und MTA gehören zu Arbeitgeber); Zukunftskräfte (`data-nav="talent"`) → `fuer-fachkraefte` / `ausbildung-bewerbung`
-  (Bewerberseite für Auszubildende) / `physiotherapie` (bleibt zusätzlich dort). EN: Employers zeigt Physio und MTA mit Hinweis
-  "in German" auf die DE-Seiten, Talent zeigt `physiotherapie-en` und `mta-en` (Seiten für Fachkräfte). Gleiche Gliederung im Footer und mobil. Aktueller Unterpunkt `class="is-current"`.
+  (Bewerberseite für Auszubildende) / `physiotherapie` (bleibt zusätzlich dort). EN: Employers zeigt Hospitality trainees, Physio und MTA mit Hinweis
+  "in German" auf die DE-Seiten, Talent zeigt `azubis-hotellerie-gastronomie-en` (Hospitality training), `physiotherapie-en` und `mta-en` (Seiten für Fachkräfte). Gleiche Gliederung im Footer und mobil. Aktueller Unterpunkt `class="is-current"`.
   "Zukunftskräfte" ist das eigene Heinz-Wort für Bewerber:innen (statt "Talente"), nur als Oberbegriff, nie als Unterpunkt.
   Mobil: Gruppen `.mobile-group` mit je zwei `.mobile-sub`-Links. Alles bleibt auf pflegekraftvermittlung.com
   (Entscheidung Ivo, Oktober 2026: keine eigene Domain/Seite für Ausbildung).
@@ -175,11 +183,14 @@ Zusätzlich: geänderte Seiten am Handy und am Desktop ansehen, Umlaute korrekt 
   und Artikel zur Ausweitung des RAL-Gütezeichens (nur Fakten aus dem KDA-Text, mit Quelle und Datum).
   `wechsel.html` (noindex) wird im Footer verlinkt: Entscheidung Ivo offen, ob das so bleibt.
 
+- **Neue Blogartikel bekommen sprechende Dateinamen** (z. B. `physiotherapeuten-aus-dem-ausland.html`), nie `blog-post-N`. Die alten
+  `blog-post-1` bis `15` umzubenennen ist offen (mit Weiterleitungsseiten über `_werkzeuge/weiterleitungen.csv`).
+- Physio-Seiten: versteckte Platzhalter-Abschnitte (`hidden`) für Wort von Ivo, Ansprechpartner und Zitat warten auf Inhalte von Ivo.
 - Blog Faith (`blog-post-12(-en).html`) ist live (Oktober 2026). Zitate von Faith freigegeben, Name geändert, Klinikname wird bewusst nicht genannt.
 - `blog-post-11(-en).html` ist bewusst allgemein gehalten (Entscheidung Ivo, Oktober 2026: keine rechtlich bindenden Auskünfte, im Zweifel ungenauer). Keine exakten Beträge oder Fristen ergänzen; Hinweis "keine Rechtsberatung" beibehalten. Formulierung "etwas über 1.000 € brutto" jährlich prüfen.
 
 - Bewerberseite `ausbildung-bewerbung(-en).html`: "Jetzt bewerben" geht vorläufig per E-Mail an recruiting@hpstalent.de.
-  Sobald das Ankaadia-Formular für Auszubildende steht, beide Buttons (Hero und Abschluss, DE/EN) auf den neuen Link umstellen.
+  Sobald das Ankaadia-Formular für Auszubildende steht, beide Buttons (Hero und Abschluss, DE/EN) auf den neuen Link umstellen, ebenso die zwei Buttons auf `azubis-hotellerie-gastronomie-en.html`.
   Der Entscheidungskompass (nur Pflege) liegt jetzt dort; auf `fuer-fachkraefte` steht nur noch ein Hinweis mit Link.
 - `ausbildung(-en).html` nennt bewusst keine exakten Rechtswerte mehr ("etwas über 1.000 € brutto", "in der Regel ein niedrigeres Niveau" als B2). Grundsatz (Ivo, Oktober 2026): keine rechtlich bindenden Auskünfte, im Zweifel ungenauer. Jährlich prüfen, ob "etwas über 1.000 €" noch stimmt.
 - Wohnraum-Absatz auf `pflegefachkraefte-berlin-brandenburg.html` noch allgemein gehalten.
