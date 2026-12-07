@@ -208,7 +208,8 @@
   .ehrlich .body-text strong{color:var(--hbo-dunkel);}
 
   .prozess .section-head{margin-bottom:16px;}
-  .prozess .body-text{max-width:56ch;margin-bottom:56px;}
+  .prozess .body-text{max-width:56ch;margin-bottom:0;}
+  .prozess .photo-grid{margin-bottom:56px;}
   .route{position:relative;}
   .route-line{display:none;}
   @media(min-width:1100px){
@@ -366,6 +367,14 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+  /* Mehr Fotos (Dez 2026) */
+  .photo-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;}
+  @media(min-width:960px){.photo-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:64px;align-items:center;}}
+  .section-photo{margin:0;}
+  .section-photo img{width:100%;height:auto;display:block;}
+  @media(max-width:959px){.section-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  .section-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;}
+  .hero .section-photo figcaption{color:var(--beton);opacity:1;}
 </style>
 <script type="application/ld+json">
 {
@@ -547,11 +556,14 @@
   <!-- WARUM WIR -->
   <section class="warum">
     <div class="wrap">
-      <div class="reveal">
+      <div class="photo-grid">
+        <div class="reveal">
         <span class="eyebrow">Why us</span>
         <h2 class="headline">We carry the risk. Not you.</h2>
         <p class="body-text">Over 30 years of experience in healthcare. Focused on international nursing professionals since 2018, with particular experience in Berlin, Brandenburg and Hesse. We know the recognition procedures of the respective state authorities. The language schools. And the people who make the real difference in the end.</p>
         <p class="body-text">The result isn't luck. It's a system, built from experience and academic research. <strong>92% of the professionals we place stay longer than three years.</strong> Because we work toward retention from the very first conversation.</p>
+      </div>
+        <figure class="section-photo reveal"><picture><source srcset="images/ivo-gespraech-beratung.webp" type="image/webp"><img width="1000" height="1250" src="images/ivo-gespraech-beratung.jpg" alt="Ivo Strassenburg in a consultation" loading="lazy"></picture><figcaption>Ivo Strassenburg, Managing Director, in conversation.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -595,12 +607,15 @@
   <!-- PROZESS -->
   <section class="prozess">
     <div class="wrap">
-      <div class="section-head reveal">
+      <div class="photo-grid">
+        <div><div class="section-head reveal">
         <span class="eyebrow">Process</span>
         <h2 class="headline">Our process. From your point of view.</h2>
       </div>
 
-      <p class="body-text reveal">6 months to the first working day, on average. Possible because behind every profile with us stands a story: verified qualifications, learned and tested German, clarified expectations. We introduce the person who really fits you and your ward.</p>
+      <p class="body-text reveal">6 months to the first working day, on average. Possible because behind every profile with us stands a story: verified qualifications, learned and tested German, clarified expectations. We introduce the person who really fits you and your ward.</p></div>
+        <figure class="section-photo reveal"><picture><source srcset="images/heinz-willkommen-ber-ivo.webp" type="image/webp"><img width="1000" height="1250" src="images/heinz-willkommen-ber-ivo.jpg" alt="Ivo Strassenburg welcomes a new nurse at Berlin BER airport" loading="lazy"></picture><figcaption>The moment everyone works towards: arrival in Berlin.</figcaption></figure>
+      </div>
 
       <div class="route reveal">
         <div class="route-line"></div>

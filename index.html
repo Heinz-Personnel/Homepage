@@ -606,6 +606,14 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+  /* Mehr Fotos (Dez 2026) */
+  .photo-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;}
+  @media(min-width:960px){.photo-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:64px;align-items:center;}}
+  .section-photo{margin:0;}
+  .section-photo img{width:100%;height:auto;display:block;}
+  @media(max-width:959px){.section-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  .section-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;}
+  .hero .section-photo figcaption{color:var(--beton);opacity:1;}
 </style>
 <script type="application/ld+json">
 {

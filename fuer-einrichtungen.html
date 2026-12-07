@@ -207,7 +207,8 @@
   .ehrlich .body-text strong{color:var(--hbo-dunkel);}
 
   .prozess .section-head{margin-bottom:16px;}
-  .prozess .body-text{max-width:56ch;margin-bottom:56px;}
+  .prozess .body-text{max-width:56ch;margin-bottom:0;}
+  .prozess .photo-grid{margin-bottom:56px;}
   .route{position:relative;}
   .route-line{display:none;}
   @media(min-width:1100px){
@@ -365,6 +366,14 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+  /* Mehr Fotos (Dez 2026) */
+  .photo-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:40px;}
+  @media(min-width:960px){.photo-grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:64px;align-items:center;}}
+  .section-photo{margin:0;}
+  .section-photo img{width:100%;height:auto;display:block;}
+  @media(max-width:959px){.section-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  .section-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;}
+  .hero .section-photo figcaption{color:var(--beton);opacity:1;}
 </style>
 <script type="application/ld+json">
 {
@@ -581,11 +590,14 @@
   <!-- WARUM WIR -->
   <section class="warum">
     <div class="wrap">
-      <div class="reveal">
+      <div class="photo-grid">
+        <div class="reveal">
         <span class="eyebrow">Warum wir</span>
         <h2 class="headline">Wir tragen das Risiko. Nicht Sie.</h2>
         <p class="body-text">Über 30 Jahre Erfahrung im Gesundheitswesen. Seit 2018 fokussiert auf internationale Pflegefachkräfte, mit besonderer Erfahrung in Berlin, Brandenburg und Hessen. Wir kennen die Anerkennungsverfahren der jeweiligen Landesbehörden. Die Sprachschulen. Und die Menschen, die am Ende den Unterschied machen.</p>
         <p class="body-text">Das Ergebnis ist kein Zufall. Es ist ein System, entwickelt aus Erfahrung und wissenschaftlichen Erkenntnissen. <strong>92% unserer vermittelten Fachkräfte bleiben länger als drei Jahre.</strong> Weil wir vom ersten Gespräch an auf Bindung setzen.</p>
+      </div>
+        <figure class="section-photo reveal"><picture><source srcset="images/ivo-gespraech-beratung.webp" type="image/webp"><img width="1000" height="1250" src="images/ivo-gespraech-beratung.jpg" alt="Ivo Straßenburg im Beratungsgespräch" loading="lazy"></picture><figcaption>Ivo Straßenburg, Geschäftsführer, im Gespräch.</figcaption></figure>
       </div>
     </div>
   </section>
@@ -629,12 +641,15 @@
   <!-- PROZESS -->
   <section class="prozess">
     <div class="wrap">
-      <div class="section-head reveal">
+      <div class="photo-grid">
+        <div><div class="section-head reveal">
         <span class="eyebrow">Ablauf</span>
         <h2 class="headline">Unser Prozess. Aus Ihrer Sicht.</h2>
       </div>
 
-      <p class="body-text reveal">6 Monate bis zum ersten Arbeitstag, im Schnitt. Möglich, weil hinter jedem Profil bei uns eine Geschichte steht: geprüfte Qualifikation, erlerntes und geprüftes Deutsch, geklärte Erwartungen. Wir stellen die Person vor, die wirklich zu Ihnen und Ihrer Station passt.</p>
+      <p class="body-text reveal">6 Monate bis zum ersten Arbeitstag, im Schnitt. Möglich, weil hinter jedem Profil bei uns eine Geschichte steht: geprüfte Qualifikation, erlerntes und geprüftes Deutsch, geklärte Erwartungen. Wir stellen die Person vor, die wirklich zu Ihnen und Ihrer Station passt.</p></div>
+        <figure class="section-photo reveal"><picture><source srcset="images/heinz-willkommen-ber-ivo.webp" type="image/webp"><img width="1000" height="1250" src="images/heinz-willkommen-ber-ivo.jpg" alt="Ivo Straßenburg begrüßt eine neue Pflegefachkraft am Flughafen BER" loading="lazy"></picture><figcaption>Der Moment, auf den alle hinarbeiten: Ankunft in Berlin.</figcaption></figure>
+      </div>
 
       <div class="route reveal">
         <div class="route-line"></div>

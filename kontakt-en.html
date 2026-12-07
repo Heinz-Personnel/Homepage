@@ -260,6 +260,10 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+  .kontakt-person{display:flex;align-items:center;gap:24px;margin-bottom:40px;}
+  .kontakt-person img{width:112px;height:112px;object-fit:cover;display:block;flex-shrink:0;}
+  .kontakt-person-quote{font-family:var(--display);text-transform:uppercase;font-size:clamp(1.3rem,3vw,1.8rem);line-height:1.1;}
+  .kontakt-person-name{margin-top:8px;font-size:.92rem;opacity:.75;}
 </style>
 <script type="application/ld+json">
 {
@@ -397,6 +401,10 @@
 
   <section class="form-section">
     <div class="wrap">
+      <div class="kontakt-person reveal">
+        <picture><source srcset="images/ivo-kontakt.webp" type="image/webp"><img width="600" height="600" src="images/ivo-kontakt.jpg" alt="Ivo Strassenburg, Managing Director"></picture>
+        <div><p class="kontakt-person-quote">You talk to us directly. Not to a call centre.</p><p class="kontakt-person-name">Ivo Strassenburg, Managing Director</p></div>
+      </div>
       <div class="form-grid">
         <div class="booking-card">
           <h3>Book a call online</h3>
