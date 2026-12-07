@@ -193,6 +193,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -361,7 +374,6 @@
         <li><strong>Anerkennungspartnerschaft.</strong> Ein neuerer Weg, seit dem 1. März 2024 durch das reformierte Fachkräfteeinwanderungsgesetz möglich (§ 16d Abs. 3 AufenthG). Arbeitgeber und Fachkraft schließen dafür eine verbindliche Vereinbarung, die Anerkennung erst nach der Einreise durchzuführen und das Verfahren gemeinsam zu betreiben. Voraussetzungen sind eine mindestens zweijährige Berufsausbildung im Ausland, Deutschkenntnisse auf mindestens A2-Niveau, die Zustimmung der Bundesagentur für Arbeit und eine schriftliche Verpflichtung des Arbeitgebers, das Verfahren zu unterstützen. Die Fachkraft reist ein und arbeitet bereits, zunächst als Hilfskraft, parallel zum laufenden Anerkennungsverfahren, statt vorher im Ausland zu warten. Der Aufenthaltstitel gilt zunächst bis zu einem Jahr und lässt sich auf insgesamt bis zu drei Jahre verlängern. Bei Heinz ist dieser Weg bislang die Ausnahme, nicht der Regelfall.</li>
       </ol>
       <p>Der praktische Unterschied: Lehrgang und Kenntnisprüfung setzen in der Regel eine bereits weitgehend abgeschlossene oder laufende Anerkennung voraus, mit Einreise zum Zweck der Anerkennung, das ist bei Heinz der übliche Weg. Die Anerkennungspartnerschaft zieht die Einreise dagegen vor und lässt die Fachkraft schon vor Abschluss der Anerkennung im Betrieb mitarbeiten, in der Praxis für uns aber eher die Ausnahme.</p>
-
       <h2>Einreise trotz Defizitbescheid: schon arbeiten, während die Anerkennung läuft</h2>
       <p>Ein Defizitbescheid bedeutet nicht Warten im Ausland. Das Defizit lässt sich in Deutschland ausgleichen, genau das ist auch für uns das Ziel.</p>
       <p>In dieser Übergangsphase wird bereits gearbeitet, meist als Pflegehilfskraft, als Anpassungspraktikant:in oder als Pflegefachkraft in Anerkennung, je nachdem, wie groß die festgestellte Lücke ist. Immer unter fachlicher Aufsicht, aber eben nicht auf der Ersatzbank. Für die Einrichtung heißt das: eine zusätzliche, mitarbeitende Kraft im Haus, schon bevor das Verfahren abgeschlossen ist.</p>
@@ -372,6 +384,7 @@
       <p>Genau deshalb macht eine sorgfältige Vorbereitung von Anfang an den entscheidenden Unterschied.</p>
 
       <h2>Was Heinz für Ihre Einrichtung übernimmt</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-einwohnermeldeamt.webp" type="image/webp"><img src="images/mitte-einwohnermeldeamt.jpg" width="1600" height="1067" alt="Zwei internationale Fachkräfte vor dem Rathaus bei der Anmeldung beim Einwohnermeldeamt" loading="lazy"></picture><figcaption>Einer der ersten Behördengänge nach der Ankunft: die Anmeldung beim Einwohnermeldeamt.</figcaption></figure>
       <p>Heinz begleitet den gesamten Anerkennungsprozess, digital und persönlich zugleich. Die Prozessbegleitung läuft über die Plattform <a href="https://ankaadia.com/" target="_blank" rel="noopener">Ankaadia</a>, die Sprachförderung in Zusammenarbeit mit <a href="https://www.lingoda.com/de/" target="_blank" rel="noopener">Lingoda</a>. Das Team um Tanja Grabow und Tabeia Antonio steht der Fachkraft und der Einrichtung während des gesamten Verfahrens als feste Ansprechperson zur Seite.</p>
       <p>Diese sorgfältige Vorbereitung zeigt sich im Ergebnis: Bei Heinz liegt die Erfolgsquote der Anerkennungsverfahren bei 98 Prozent.</p>
       <p>Sie möchten wissen, wie lange der Anerkennungsprozess für Ihre nächste Pflegefachkraft konkret dauert? <a href="kontakt.html">Rufen Sie durch.</a></p>

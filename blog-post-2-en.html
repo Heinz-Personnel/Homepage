@@ -273,6 +273,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -435,8 +448,8 @@
 
       <h2>Why this matters to us</h2>
       <p>International recruitment is one of Germany's central challenges for the future. It only succeeds if everyone involved, candidates, companies, authorities, and partners abroad, takes shared responsibility. The bvifg stands for exactly this attitude: it promotes exchange, develops quality standards, and works on concrete solutions to make labor migration simpler, safer, and more predictable.</p>
-
       <h2>Our contribution to the association</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-bvifg-veranstaltung.webp" type="image/webp"><img src="images/mitte-bvifg-veranstaltung.jpg" width="1200" height="1500" alt="Roll-up banner of the Federal Association for International Skilled Worker Recruitment at an event at Frankfurt Airport" loading="lazy"></picture><figcaption>The bvifg at an industry event in Frankfurt.</figcaption></figure>
       <p>We want to actively support the network: through our practical experience from many years of successfully placing nursing professionals, through honest exchange about opportunities and hurdles in practice, and through our commitment to fair, reliable processes, for employers and professionals alike. In the coming months, we'll be actively involved in the association's working groups.</p>
 
       <h2>Together for more quality and fairness</h2>

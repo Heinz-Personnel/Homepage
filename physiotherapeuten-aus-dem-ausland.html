@@ -199,6 +199,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -404,8 +417,8 @@
         <li><strong>Klinische Praxis:</strong> Ein verpflichtendes klinisches Internship von mindestens sechs Monaten in Krankenhäusern, unter anderem in der Rehabilitation nach Operationen.</li>
         <li><strong>Gute Sprachbasis:</strong> Unterrichtet wird auf Englisch. Das hilft, die deutsche Sprache und die medizinischen Fachbegriffe zügig zu lernen.</li>
       </ul>
-
       <h2>3. Fair und verlässlich</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/heinz-sommerfest-team.webp" type="image/webp"><img src="images/heinz-sommerfest-team.jpg" width="1050" height="1400" alt="Fachkräfte und Heinz-Team beim gemeinsamen Sommerfest" loading="lazy"></picture><figcaption>Begleitung, die bleibt: Sommerfest mit Fachkräften und Team.</figcaption></figure>
       <p>Für Physiotherapeutinnen und Physiotherapeuten gelten bei uns dieselben Grundsätze wie bei unseren Pflegefachkräften: keine Kosten für die Fachkräfte, keine Rückzahlungsklauseln, transparente Verträge und persönliche Begleitung.</p>
       <p>Eine Fachkraft zu gewinnen ist erst die halbe Miete. Entscheidend ist, dass sie bleibt. Deshalb begleiten wir nicht nur bis zur Ankunft, sondern auch danach: beim Ankommen im Team, im Alltag und bis zur Berufserlaubnis. In der Pflege haben 92 % unserer Vermittlungen länger als drei Jahre Bestand. Diese Zahl stammt aus der Pflege. Für die Physiotherapie bauen wir gerade eigene Erfahrung auf.</p>
       <p>Dazu kommt unsere Garantie: Kündigt die Fachkraft in den ersten 18 Monaten selbst, suchen wir ohne Zusatzkosten neu.</p>

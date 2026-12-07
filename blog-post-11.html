@@ -193,6 +193,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -412,7 +425,6 @@
 
       <h2>Die Zustimmung der Bundesagentur für Arbeit</h2>
       <p>Bei einer betrieblichen Ausbildung muss in der Regel die Bundesagentur für Arbeit zustimmen. Sie achtet vor allem darauf, dass ausländische Auszubildende zu vergleichbaren Bedingungen eingestellt werden wie deutsche Auszubildende. Das Verfahren läuft zwischen den Behörden.</p>
-
       <h2>Schulabschluss</h2>
       <p>Welcher Schulabschluss nötig ist, hängt vom Beruf ab. Für die Pflegeausbildung sieht das Pflegeberufegesetz in der Regel einen mittleren Schulabschluss oder eine vergleichbare Schulbildung vor. Ausländische Zeugnisse werden dafür von einer Landesstelle bewertet. Heinz empfiehlt Bewerber:innen zwölf Jahre Schule. Das ist keine Pflicht, erleichtert aber die Berufsschule.</p>
 
@@ -420,6 +432,7 @@
       <p>Für Ausbildungsbetriebe gibt es ein beschleunigtes Verfahren, das bei der Ausländerbehörde beantragt werden kann. Ob es sich im Einzelfall lohnt, besprechen wir gemeinsam.</p>
 
       <h2>Während und nach der Ausbildung</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-azubis-main-kinzig.webp" type="image/webp"><img src="images/mitte-azubis-main-kinzig.jpg" width="1600" height="1067" alt="Eine Gruppe internationaler Nachwuchskräfte vor den Main-Kinzig-Kliniken" loading="lazy"></picture><figcaption>Angekommen: eine neue Gruppe an den Main-Kinzig-Kliniken.</figcaption></figure>
       <p>Die Aufenthaltserlaubnis gilt grundsätzlich für die Dauer der Ausbildung. Ein Nebenjob ist in begrenztem Umfang möglich. Mit dem deutschen Abschluss entfällt ein Anerkennungsverfahren für einen ausländischen Berufsabschluss. Wer danach als Fachkraft weiterarbeitet, kann den Aufenthaltstitel entsprechend anpassen lassen. Für die Suche nach einer Stelle ist ein Aufenthalt für eine begrenzte Zeit möglich, und unter weiteren Voraussetzungen kommt später auch ein dauerhaftes Aufenthaltsrecht in Betracht.</p>
       <p>Für Ihren Betrieb bedeutet das: Wer bei Ihnen ausgebildet wurde, kennt Ihre Abläufe und hat eine echte Perspektive, zu bleiben.</p>
 

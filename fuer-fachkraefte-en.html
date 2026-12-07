@@ -353,6 +353,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -569,12 +582,17 @@
   <!-- IHR WEG -->
   <section class="weg" id="weg">
     <div class="wrap">
+      <div class="text-photo">
+      <div>
       <div class="section-head reveal">
         <span class="eyebrow">Your Path</span>
         <h2 class="headline">Step by step to Germany.</h2>
       </div>
 
       <p class="body-text reveal">We stay with you from the first conversation to the day you arrive on the team, and through everything that comes after. Language training and recognition run in parallel. From your application to your start in Germany, expect 12 to 18 months. Most of that time goes into your German, and you are never on your own with it.</p>
+      </div>
+      <figure class="side-photo"><picture><source srcset="images/mitte-ankunft-frankfurt.webp" type="image/webp"><img src="images/mitte-ankunft-frankfurt.jpg" width="1200" height="1500" alt="Two professionals with suitcases and Heinz bags arriving at Frankfurt Airport" loading="lazy"></picture><figcaption>Arrived in Frankfurt.</figcaption></figure>
+      </div>
 
       <div class="timeline reveal">
 

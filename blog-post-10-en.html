@@ -194,6 +194,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -366,7 +379,6 @@
         <li><strong>Anerkennungspartnerschaft (recognition partnership).</strong> A newer path, possible since 1 March 2024 under the reformed Skilled Immigration Act (Section 16d(3) of the Residence Act). The employer and the professional sign a binding agreement to carry out recognition only after entry and to pursue the procedure together. The requirements are at least two years of vocational training abroad, German at A2 level or higher, approval from the Federal Employment Agency, and a written commitment from the employer to support the procedure. The professional enters Germany and already starts working, initially as an auxiliary, in parallel with the ongoing recognition procedure, instead of waiting abroad beforehand. The residence permit initially runs for up to one year and can be extended to up to three years in total. At Heinz, this path is so far the exception, not the norm.</li>
       </ol>
       <p>The practical difference: the adaptation course and the knowledge exam generally assume a recognition procedure that is already largely complete or underway, with entry for the purpose of recognition, which is the usual path at Heinz. The Anerkennungspartnerschaft, by contrast, brings entry forward and lets the professional work in the organization before recognition is finished, in practice more the exception for us.</p>
-
       <h2>Entry despite a deficiency notice: already working while recognition is underway</h2>
       <p>A deficiency notice doesn't mean waiting abroad. The gap can be closed in Germany, and that's exactly our goal too.</p>
       <p>During this transition phase, the professional is already working, usually as a nursing auxiliary, as an adaptation trainee, or as a nursing professional under recognition, depending on the size of the identified gap. Always under professional supervision, but not sitting on the sidelines. For the organization, that means an additional, working pair of hands on the floor, before the procedure is even finished.</p>
@@ -377,6 +389,7 @@
       <p>That is exactly why careful preparation from the very start makes the decisive difference.</p>
 
       <h2>What Heinz takes care of for your organization</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-einwohnermeldeamt.webp" type="image/webp"><img src="images/mitte-einwohnermeldeamt.jpg" width="1600" height="1067" alt="Two international professionals outside the town hall when registering their address" loading="lazy"></picture><figcaption>One of the first official errands after arrival: registering at the residents’ registration office.</figcaption></figure>
       <p>Heinz accompanies the entire recognition process, both digitally and personally. Process support runs through the <a href="https://ankaadia.com/" target="_blank" rel="noopener">Ankaadia</a> platform, with language training in cooperation with <a href="https://www.lingoda.com/de/" target="_blank" rel="noopener">Lingoda</a>. The team around Tanja Grabow and Tabeia Antonio is on hand as a fixed point of contact for both the nursing professional and the organization throughout the entire procedure.</p>
       <p>This careful preparation shows in the result: at Heinz, the success rate of recognition procedures is 98 percent.</p>
       <p>Want to know how long the recognition process will actually take for your next nursing professional? <a href="kontakt-en.html">Let's talk.</a></p>

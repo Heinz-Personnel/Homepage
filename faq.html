@@ -252,6 +252,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -647,9 +660,14 @@
 
   <section class="footer-cta">
     <div class="wrap reveal">
+      <div class="text-photo">
+      <div>
       <h2 class="headline">Ihre Frage nicht dabei?</h2>
       <p class="body-text">Schreiben Sie uns direkt. Wir melden uns persönlich zurück.</p>
       <a href="kontakt.html" class="btn btn--big">Kontakt aufnehmen</a>
+      </div>
+      <figure class="side-photo"><picture><source srcset="images/ivo-gespraech-beratung.webp" type="image/webp"><img src="images/ivo-gespraech-beratung.jpg" width="1000" height="1250" alt="Ivo Straßenburg im Beratungsgespräch" loading="lazy"></picture><figcaption>Ivo Straßenburg im Beratungsgespräch.</figcaption></figure>
+      </div>
     </div>
   </section>
 

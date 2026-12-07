@@ -272,6 +272,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -483,8 +496,8 @@
 
       <h2>Warum uns das wichtig ist</h2>
       <p>Die internationale Fachkräftegewinnung ist eine der zentralen Zukunftsaufgaben Deutschlands. Sie gelingt nur, wenn alle Beteiligten, Kandidat:innen, Unternehmen, Behörden und Partner im Ausland, gemeinsam Verantwortung übernehmen. Der bvifg steht für genau diese Haltung: Er fördert den Austausch, entwickelt Qualitätsstandards und arbeitet an konkreten Lösungen, um Fachkräftemigration einfacher, sicherer und planbarer zu machen.</p>
-
       <h2>Unser Beitrag im Verband</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-bvifg-veranstaltung.webp" type="image/webp"><img src="images/mitte-bvifg-veranstaltung.jpg" width="1200" height="1500" alt="Aufsteller des Bundesverbands Internationale Fachkräftegewinnung bei einer Veranstaltung am Frankfurter Flughafen" loading="lazy"></picture><figcaption>Der bvifg bei einer Branchenveranstaltung in Frankfurt.</figcaption></figure>
       <p>Wir möchten das Netzwerk tatkräftig unterstützen: durch unseren praktischen Erfahrungsschatz aus vielen Jahren erfolgreicher Vermittlung von Pflegefachkräften, durch ehrlichen Austausch über Chancen und Hürden in der Praxis, und durch unseren Einsatz für faire, verlässliche Prozesse, für Arbeitgeber und Fachkräfte gleichermaßen. In den kommenden Monaten bringen wir uns aktiv in die Arbeitsgruppen des Verbands ein.</p>
 
       <h2>Gemeinsam für mehr Qualität und Fairness</h2>

@@ -199,6 +199,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -408,8 +421,8 @@
         <li><strong>Clinical practice:</strong> A mandatory clinical internship of at least six months in hospitals, including rehabilitation after surgery.</li>
         <li><strong>A good basis for language:</strong> Teaching is in English. This helps graduates learn German and the medical terminology quickly.</li>
       </ul>
-
       <h2>3. Fair and reliable</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/heinz-sommerfest-team.webp" type="image/webp"><img src="images/heinz-sommerfest-team.jpg" width="1050" height="1400" alt="Professionals and the Heinz team at a summer party" loading="lazy"></picture><figcaption>Support that lasts: summer party with professionals and team.</figcaption></figure>
       <p>For physical therapists, the same principles apply as for our nurses: no costs for the professionals, no repayment clauses, transparent contracts and personal support.</p>
       <p>Finding a professional is only half the job. What matters is that they stay. That is why our support continues after arrival: settling into the team, everyday life and the way to the professional license. In nursing, 92 % of our placements last longer than three years. This figure comes from nursing. In physiotherapy, we are building our own experience right now.</p>
       <p>On top of that, our guarantee: if the professional resigns within the first 18 months, we search again at no extra cost.</p>

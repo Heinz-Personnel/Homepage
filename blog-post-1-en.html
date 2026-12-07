@@ -273,6 +273,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -434,6 +447,7 @@
       <p>Heinz Personnel Solutions GmbH has been awarded the RAL quality seal "Faire Anwerbung Pflege Deutschland". The certification confirms our commitment to placing international nursing professionals responsibly, transparently, and sustainably, with clear standards and a consistent focus on integration.</p>
 
       <h2>What the RAL quality seal means</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-pflegeschule-uebungsraum.webp" type="image/webp"><img src="images/mitte-pflegeschule-uebungsraum.jpg" width="1200" height="1500" alt="Nursing students practising on a simulation mannequin at a nursing school in the Philippines" loading="lazy"></picture><figcaption>Hands-on training: practice room at a nursing school in the Philippines.</figcaption></figure>
       <p>The quality seal stands for binding quality criteria in international nursing recruitment. It is awarded on the basis of independent audits and clearly defined standards that ensure nursing professionals are protected from unfair practices, hidden costs, and unrealistic expectations. Key requirements include, among others:</p>
       <ul>
         <li>The employer-pays principle: no placement or recruitment costs for nursing professionals</li>
@@ -442,7 +456,6 @@
         <li>Structured support before, during, and after entry into Germany</li>
         <li>Clear responsibilities and documented processes throughout the entire placement chain</li>
       </ul>
-
       <h2>Integration instead of short-term placement</h2>
       <p>For us, fair recruitment means more than a single placement step. We understand international nursing recruitment as long-term support: from the first consultation, through language preparation, recognition and entry, all the way to sustainable integration in Germany. The RAL certification confirms that we're on the right path, and encourages us to keep going.</p>
 

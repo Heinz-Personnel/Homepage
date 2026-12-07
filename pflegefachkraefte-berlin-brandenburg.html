@@ -253,6 +253,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -426,10 +439,15 @@
   <section class="prose">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Berlin</span>
+        <div class="text-photo">
+      <div>
+      <span class="eyebrow">Berlin</span>
         <h2 class="headline">Vielfalt, die trägt.</h2>
         <p class="body-text">Internationale Pflegefachkräfte kommen in Berlin nicht in die Fremde. Sie finden eine Stadt, in der bereits eine gewachsene philippinische und internationale Community lebt. Das senkt die Eingewöhnungshürde spürbar, weil sich Fachkräfte von Anfang an nicht isoliert fühlen.</p>
         <p class="body-text">Genau diese Art der Begleitung steht hinter unserer Bleibequote: <strong>92% der von Heinz vermittelten Pflegefachkräfte sind auch nach drei Jahren noch in ihrer Einrichtung tätig.</strong></p>
+      </div>
+      <figure class="side-photo"><picture><source srcset="images/mitte-willkommen-ber.webp" type="image/webp"><img src="images/mitte-willkommen-ber.jpg" width="1200" height="1500" alt="Ivo Straßenburg begrüßt eine Pflegefachkraft am Flughafen BER mit einem Willkommensbanner" loading="lazy"></picture><figcaption>Ankunft am BER: Willkommen in Berlin.</figcaption></figure>
+      </div>
       </div>
     </div>
   </section>

@@ -194,6 +194,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -417,7 +430,6 @@
 
       <h2>Approval by the Federal Employment Agency</h2>
       <p>For in-company training, the Federal Employment Agency usually has to give its approval. It mainly checks that apprentices from abroad are hired on terms comparable to German apprentices. The procedure runs between the authorities.</p>
-
       <h2>School leaving certificate</h2>
       <p>The required school certificate depends on the occupation. For nursing training, the Nursing Professions Act usually requires an intermediate school certificate or comparable schooling. Foreign certificates are assessed by a state authority. Heinz recommends twelve years of school to applicants. This is not mandatory, but it makes vocational school easier.</p>
 
@@ -425,6 +437,7 @@
       <p>Training companies can apply for a fast-track procedure at the immigration office. We discuss together whether it makes sense in your case.</p>
 
       <h2>During and after the training</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-azubis-main-kinzig.webp" type="image/webp"><img src="images/mitte-azubis-main-kinzig.jpg" width="1600" height="1067" alt="A group of international trainees outside the Main-Kinzig-Kliniken" loading="lazy"></picture><figcaption>Arrived: a new group at the Main-Kinzig-Kliniken.</figcaption></figure>
       <p>The residence permit generally covers the duration of the training. A side job is possible to a limited extent. With a German qualification, there is no recognition procedure for a foreign qualification. Anyone who continues working as a skilled worker can have the residence permit adjusted accordingly. A stay for a limited period is possible to look for a job, and under further conditions a permanent right of residence may come into consideration later.</p>
       <p>For your company, this means: someone you trained knows your processes and has a real reason to stay.</p>
 

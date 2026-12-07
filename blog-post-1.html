@@ -272,6 +272,19 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+
+  /* Foto neben dem passenden Textabschnitt (Dez 2026) */
+  .side-photo{margin:24px 0;}
+  .side-photo img{width:100%;height:auto;display:block;}
+  .side-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;line-height:1.5;}
+  @media(max-width:959px){.side-photo img{aspect-ratio:4/3;object-fit:cover;}}
+  @media(min-width:960px){
+    .side-photo--float{float:right;width:38%;margin:6px 0 20px 40px;}
+    .article-content h2{clear:right;}
+    .text-photo{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:64px;align-items:center;}
+    .text-photo .side-photo{margin:0;}
+    .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -482,6 +495,7 @@
       <p>Heinz Personnel Solutions GmbH wurde mit dem RAL-Gütezeichen „Faire Anwerbung Pflege Deutschland" ausgezeichnet. Die Zertifizierung bestätigt unseren Anspruch, internationale Pflegefachkräfte verantwortungsvoll, transparent und nachhaltig zu vermitteln, mit klaren Standards und einem konsequenten Fokus auf Integration.</p>
 
       <h2>Was das RAL-Gütezeichen bedeutet</h2>
+      <figure class="side-photo side-photo--float"><picture><source srcset="images/mitte-pflegeschule-uebungsraum.webp" type="image/webp"><img src="images/mitte-pflegeschule-uebungsraum.jpg" width="1200" height="1500" alt="Pflegestudierende üben an einer Simulationspuppe in einer Pflegeschule auf den Philippinen" loading="lazy"></picture><figcaption>Praxisnahe Ausbildung: Übungsraum einer Pflegeschule auf den Philippinen.</figcaption></figure>
       <p>Das Gütezeichen steht für verbindliche Qualitätskriterien bei der internationalen Pflegekräftevermittlung. Die Vergabe erfolgt auf Grundlage unabhängiger Prüfungen und klar definierter Standards, die sicherstellen, dass Pflegefachkräfte vor unfairen Praktiken, verdeckten Kosten und unrealistischen Erwartungen geschützt werden. Zu den zentralen Anforderungen gehören unter anderem:</p>
       <ul>
         <li>Das Employer-Pays-Prinzip: keine Vermittlungs- oder Rekrutierungskosten für Pflegefachkräfte</li>
@@ -490,7 +504,6 @@
         <li>Strukturierte Begleitung vor, während und nach der Einreise</li>
         <li>Klare Zuständigkeiten und dokumentierte Prozesse entlang der gesamten Vermittlungskette</li>
       </ul>
-
       <h2>Integration statt kurzfristiger Vermittlung</h2>
       <p>Für uns bedeutet faire Anwerbung mehr als ein einzelner Vermittlungsschritt. Wir verstehen internationale Pflegekräftevermittlung als langfristige Begleitung: von der ersten Beratung über Sprachvorbereitung, Anerkennung und Einreise bis hin zur nachhaltigen Integration in Deutschland. Die RAL-Zertifizierung bestätigt uns darin, diesen Weg konsequent weiterzugehen.</p>
 
