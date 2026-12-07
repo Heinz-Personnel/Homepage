@@ -57,7 +57,7 @@ Für Vergleiche `diff` verwenden. Commit und Push macht immer Ivo.
 ## 4. Feste Fakten (nur diese Zahlen verwenden)
 
 - Heinz Personnel Solutions GmbH, Am Eichenhain 32, 13465 Berlin · info@hpstalent.de
-- Geschäftsführung: Ivo Straßenburg · Team: Sören Heinz (Key Account & Vertrieb), Tabeia Antonio (Integrationsmanagerin), Tanja Grabow (Fachkräftebetreuung)
+- Geschäftsführung: Ivo Straßenburg · Team: Sören Heinz (Key Account & Vertrieb), Tabeia Antonio (Integrationsmanagerin), Tanja Grabow (Fachkräftebetreuung), Madlen Röder (Integrationsmanagerin Süddeutschland, seit 07.12.2026 auf der Teamseite)
 - 30 Jahre Erfahrung im Gesundheitswesen, seit 2018 internationale Vermittlung
 - 400+ vermittelte Pflegefachkräfte · 92 % bleiben länger als 3 Jahre · 98 % erfolgreiche Berufsanerkennungen
 - RAL-Gütezeichen "Faire Anwerbung Pflege" (vergeben durch GAPA) · Mitglied im bvifg

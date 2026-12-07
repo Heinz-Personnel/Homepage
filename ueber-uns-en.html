@@ -38,8 +38,8 @@
     --hbo-mittel:#7C8CFF;
     --hbo-hell:#D6DBFF;
     --orange:#FF5A1F;
-    --schwarz:#0B0B0B;
-    --charcoal:#161616;
+    --schwarz:#23211E;
+    --charcoal:#2E2B27;
     --beton:#E7E3DC;
     --weiss:#FFFFFF;
     --display: 'Anton', sans-serif;
@@ -68,7 +68,7 @@
     font-family:var(--body);font-weight:700;font-size:.72rem;letter-spacing:.14em;
     text-transform:uppercase;color:var(--hbo-basis);display:block;margin-bottom:14px;
   }
-  .eyebrow--onblue{color:var(--hbo-hell);}
+  .eyebrow--onblue{color:var(--beton);}
   .eyebrow--onblack{color:var(--weiss);}
 
   .btn, .hero-path, .body-text, p{font-size:var(--text-body);}
@@ -193,23 +193,24 @@
     background:rgba(11,11,11,.14);border:1px solid rgba(11,11,11,.14);
   }
   @media(min-width:600px){.team-grid{grid-template-columns:1fr 1fr;}}
-  @media(min-width:960px){.team-grid{grid-template-columns:1fr 1fr 1fr 1fr;}}
+  @media(min-width:960px){.team-grid{grid-template-columns:repeat(5,minmax(0,1fr));}}
   .team-card{background:var(--beton);}
   .team-photo{width:100%;aspect-ratio:1/1;overflow:hidden;background:var(--hbo-dunkel);}
   .team-photo img{width:100%;height:100%;object-fit:cover;}
-  .team-info{padding:24px;}
+  .team-info{padding:20px;}
   .team-info .name{font-weight:800;font-size:1.05rem;}
   .team-info .role{
     font-size:.85rem;font-weight:600;color:var(--hbo-dunkel);
     text-transform:uppercase;letter-spacing:.04em;margin:6px 0 14px;
   }
+  @media(min-width:960px){.team-info .role{text-transform:none;letter-spacing:0;font-size:.85rem;}}
   .team-info .body-text{font-size:.92rem;opacity:.85;}
   .team-footnote{margin-top:32px;max-width:64ch;font-size:.94rem;opacity:.75;}
 
   /* -------- Footer CTA -------- */
   .footer-cta{background:var(--hbo-basis);color:var(--weiss);text-align:left;}
   .footer-cta .headline{color:var(--weiss);margin-bottom:20px;}
-  .footer-cta .body-text{color:var(--hbo-hell);max-width:56ch;font-size:1.05rem;margin-bottom:32px;}
+  .footer-cta .body-text{color:var(--beton);max-width:56ch;font-size:1.05rem;margin-bottom:32px;}
   .footer-cta .btn{background:var(--weiss);border-color:var(--weiss);color:var(--hbo-dunkel);max-width:360px;}
   .footer-cta .btn:hover{background:transparent;color:var(--weiss);border-color:var(--weiss);}
 
@@ -410,7 +411,7 @@
 
       <div class="team-grid reveal">
         <div class="team-card">
-          <div class="team-photo"><picture><source srcset="images/team-ivo.webp" type="image/webp"><img width="1049" height="1400" src="images/team-ivo.jpg" alt="Ivo Strassenburg"></picture></div>
+          <div class="team-photo"><picture><source srcset="images/team-ivo.webp" type="image/webp"><img width="600" height="600" src="images/team-ivo.jpg" alt="Ivo Strassenburg"></picture></div>
           <div class="team-info">
             <div class="name">Ivo Strassenburg</div>
             <div class="role">Managing Director</div>
@@ -418,7 +419,7 @@
           </div>
         </div>
         <div class="team-card">
-          <div class="team-photo"><picture><source srcset="images/team-soeren.webp" type="image/webp"><img width="663" height="663" src="images/team-soeren.jpg" alt="Sören Heinz" loading="lazy"></picture></div>
+          <div class="team-photo"><picture><source srcset="images/team-soeren.webp" type="image/webp"><img width="600" height="600" src="images/team-soeren.jpg" alt="Sören Heinz" loading="lazy"></picture></div>
           <div class="team-info">
             <div class="name">Sören Heinz</div>
             <div class="role">Key Account &amp; Sales</div>
@@ -426,7 +427,7 @@
           </div>
         </div>
         <div class="team-card">
-          <div class="team-photo"><picture><source srcset="images/team-tabeia.webp" type="image/webp"><img width="993" height="1400" src="images/team-tabeia.jpg" alt="Tabeia Antonio" loading="lazy"></picture></div>
+          <div class="team-photo"><picture><source srcset="images/team-tabeia.webp" type="image/webp"><img width="600" height="600" src="images/team-tabeia.jpg" alt="Tabeia Antonio" loading="lazy"></picture></div>
           <div class="team-info">
             <div class="name">Tabeia Antonio</div>
             <div class="role">Integration Manager</div>
@@ -434,16 +435,24 @@
           </div>
         </div>
         <div class="team-card">
-          <div class="team-photo"><picture><source srcset="images/team-tanja.webp" type="image/webp"><img width="1399" height="933" src="images/team-tanja.jpg" alt="Tanja Grabow" loading="lazy"></picture></div>
+          <div class="team-photo"><picture><source srcset="images/team-tanja.webp" type="image/webp"><img width="600" height="600" src="images/team-tanja.jpg" alt="Tanja Grabow" loading="lazy"></picture></div>
           <div class="team-info">
             <div class="name">Tanja Grabow</div>
             <div class="role">Staff Support &middot; Freelance</div>
             <p class="body-text">Supports us on a freelance basis with integrating our professionals. From arrival to everyday life on the team.</p>
           </div>
         </div>
+        <div class="team-card">
+          <div class="team-photo"><picture><source srcset="images/team-madlen.webp" type="image/webp"><img width="600" height="600" src="images/team-madlen.jpg" alt="Madlen Röder" loading="lazy"></picture></div>
+          <div class="team-info">
+            <div class="name">Madlen Röder</div>
+            <div class="role">Integration Manager, Southern Germany</div>
+            <p class="body-text">Supports professionals and teams in southern Germany. From arrival to everyday life on the ward.</p>
+          </div>
+        </div>
       </div>
 
-      <p class="team-footnote reveal">Alongside Ivo, Sören, Tabeia and Tanja, further colleagues work in the background for you depending on the project. Feel free to meet the whole team in a personal conversation.</p>
+      <p class="team-footnote reveal">Alongside Ivo, Sören, Tabeia, Tanja and Madlen, further colleagues work in the background for you depending on the project. Feel free to meet the whole team in a personal conversation.</p>
     </div>
   </section>
 
