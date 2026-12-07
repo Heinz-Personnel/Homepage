@@ -174,7 +174,10 @@
   .presse-stats{display:flex;flex-wrap:wrap;gap:48px;margin-top:40px;}
   .presse-stat .num{font-family:var(--display);font-size:clamp(2.6rem,6vw,3.6rem);line-height:.9;color:var(--hbo-dunkel);}
   .presse-stat .label{font-size:.92rem;font-weight:600;opacity:.75;margin-top:8px;max-width:24ch;}
-  .presse-photo{margin-top:40px;max-width:360px;}
+  .presse-photos{margin-top:40px;display:grid;grid-template-columns:1fr;gap:24px;max-width:760px;align-items:stretch;}
+  @media(min-width:640px){.presse-photos{grid-template-columns:1fr 1fr;}}
+  .presse-photo{margin:0;}
+  .presse-credit{margin-top:16px;font-size:.85rem;opacity:.65;}
   .presse-photo img{width:100%;}
   .presse-photo .cap{margin-top:10px;font-size:.85rem;opacity:.65;}
 
@@ -461,12 +464,19 @@
   <section class="form-section">
     <div class="wrap">
       <div class="section-head reveal">
-        <h2 class="headline">Press Photo</h2>
+        <h2 class="headline">Press Photos</h2>
       </div>
-      <div class="presse-photo">
-        <picture><source srcset="images/presse-foto-ivo.webp" type="image/webp"><img width="1200" height="1801" src="images/presse-foto-ivo.jpg" alt="Ivo Strassenburg, Managing Director Heinz Personnel Solutions"></picture>
-        <p class="cap">Ivo Strassenburg, Managing Director Heinz Personnel Solutions GmbH.</p>
+      <div class="presse-photos">
+        <figure class="presse-photo">
+          <picture><source srcset="images/presse-foto-ivo.webp" type="image/webp"><img width="1200" height="1801" src="images/presse-foto-ivo.jpg" alt="Ivo Strassenburg, Managing Director Heinz Personnel Solutions"></picture>
+          <figcaption class="cap">Ivo Strassenburg, Managing Director Heinz Personnel Solutions GmbH.</figcaption>
+        </figure>
+        <figure class="presse-photo">
+          <picture><source srcset="images/presse-foto-ivo-gespraech.webp" type="image/webp"><img width="1200" height="1801" src="images/presse-foto-ivo-gespraech.jpg" alt="Ivo Strassenburg in conversation" loading="lazy"></picture>
+          <figcaption class="cap">Ivo Strassenburg in conversation.</figcaption>
+        </figure>
       </div>
+      <p class="presse-credit">Photos: Susanne Tockan Fotografie.</p>
     </div>
   </section>
 
@@ -478,6 +488,10 @@
       <div class="links-list">
         <div class="links-item">
           <a href="/presse-foto-ivo-hires.jpg" download="Press-photo-Ivo-Strassenburg.jpg">Press photo Ivo Strassenburg</a>
+          <p>High resolution, JPG, 1716 × 2576 pixels, for print and web. Photo: Susanne Tockan Fotografie.</p>
+        </div>
+        <div class="links-item">
+          <a href="/images/presse-foto-ivo-gespraech-hires.jpg" download="Press-photo-Ivo-Strassenburg-conversation.jpg">Press photo Ivo Strassenburg in conversation</a>
           <p>High resolution, JPG, 1716 × 2576 pixels, for print and web. Photo: Susanne Tockan Fotografie.</p>
         </div>
         <div class="links-item">
