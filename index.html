@@ -614,6 +614,21 @@
   @media(max-width:959px){.section-photo img{aspect-ratio:4/3;object-fit:cover;}}
   .section-photo figcaption{font-size:.85rem;opacity:.7;margin-top:10px;}
   .hero .section-photo figcaption{color:var(--beton);opacity:1;}
+
+  /* Hero-Bildwand (Dez 2026): echte Ankunfts- und Teamfotos, rechts randlos, links weicher Übergang ins Blau */
+  .hero{position:relative;overflow:hidden;}
+  .ank-wall{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:40px -20px 0;}
+  .ank-wall img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;display:block;}
+  .ank-wall .dx{display:none;}
+  @media(min-width:960px){
+    .hero .wrap>*:not(.ank-wall){max-width:48%;position:relative;z-index:2;}
+    .hero .hero-line1,.hero .hero-line2{font-size:clamp(2.6rem,4.4vw,4.4rem);}
+    .ank-wall{position:absolute;top:0;right:0;bottom:0;width:54vw;margin:0;grid-template-columns:repeat(5,minmax(0,1fr));grid-template-rows:repeat(4,minmax(0,1fr));
+      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 24%);mask-image:linear-gradient(to right,transparent 0,#000 24%);}
+    .ank-wall .dx{display:block;}
+    .hero .hero-line2-wrap{min-height:2.25em;}
+    .ank-wall img{height:100%;aspect-ratio:auto;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -797,6 +812,8 @@
         <a href="fuer-einrichtungen.html" class="hero-path">Für Arbeitgeber</a>
         <a href="fuer-fachkraefte.html" class="hero-path">Für Fachkräfte</a>
       </div>
+
+      <div class="ank-wall" aria-hidden="true"><img src="images/hero-wand/wand-01.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-02.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-03.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-04.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-05.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-06.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-07.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-08.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-09.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-10.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-11.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-12.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-13.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-14.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-15.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-16.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-17.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-18.webp" width="400" height="400" alt="" decoding="async"><img src="images/hero-wand/wand-19.webp" width="400" height="400" alt="" decoding="async" class="dx"><img src="images/hero-wand/wand-20.webp" width="400" height="400" alt="" decoding="async"></div>
     </div>
   </section>
 
