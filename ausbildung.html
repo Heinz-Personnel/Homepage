@@ -8,8 +8,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://*.googletagmanager.com https://*.visableleads.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://*.visableleads.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://www.google.de; connect-src 'self' https://*.visableleads.com https://*.googletagmanager.com https://*.google-analytics.com https://*.analytics.google.com https://googleads.g.doubleclick.net https://www.googleadservices.com https://www.google.com https://www.google.de; form-action 'self' https://formspree.io; frame-ancestors 'self'; base-uri 'self';">
 <meta name="google-site-verification" content="4ih2UXl47iAqhL2-UGvUgYXGfVS-HxsPBSvBsj9QTIY">
-<title>Azubis aus dem Ausland für Ihren Betrieb | Heinz</title>
-<meta name="description" content="Auszubildende aus dem Ausland für Ihren Betrieb, z. B. in Pflege, Handwerk oder Logistik. Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.">
+<title>Azubis aus dem Ausland finden: Handwerk und Pflege | Heinz</title>
+<meta name="description" content="Azubis finden für Handwerk, Pflege und Logistik: Auszubildende aus dem Ausland mit Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.">
 <link rel="canonical" href="https://pflegekraftvermittlung.com/ausbildung.html">
 <link rel="alternate" hreflang="de" href="https://pflegekraftvermittlung.com/ausbildung.html">
 <link rel="alternate" hreflang="en" href="https://pflegekraftvermittlung.com/ausbildung-en.html">
@@ -18,14 +18,14 @@
 <meta property="og:site_name" content="Heinz Personnel Solutions">
 <meta property="og:locale" content="de_DE">
 <meta property="og:url" content="https://pflegekraftvermittlung.com/ausbildung.html">
-<meta property="og:title" content="Azubis aus dem Ausland für Ihren Betrieb | Heinz">
-<meta property="og:description" content="Auszubildende aus dem Ausland für Ihren Betrieb, z. B. in Pflege, Handwerk oder Logistik. Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.">
+<meta property="og:title" content="Azubis aus dem Ausland finden: Handwerk und Pflege | Heinz">
+<meta property="og:description" content="Azubis finden für Handwerk, Pflege und Logistik: Auszubildende aus dem Ausland mit Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.">
 <meta property="og:image" content="https://pflegekraftvermittlung.com/images/heinz-ankunft-arrivals-gruppe.jpg">
 <meta property="og:image:width" content="1400">
 <meta property="og:image:height" content="1049">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Azubis aus dem Ausland für Ihren Betrieb | Heinz">
-<meta name="twitter:description" content="Auszubildende aus dem Ausland für Ihren Betrieb, z. B. in Pflege, Handwerk oder Logistik. Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.">
+<meta name="twitter:title" content="Azubis aus dem Ausland finden: Handwerk und Pflege | Heinz">
+<meta name="twitter:description" content="Azubis finden für Handwerk, Pflege und Logistik: Auszubildende aus dem Ausland mit Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.">
 <meta name="twitter:image" content="https://pflegekraftvermittlung.com/images/heinz-ankunft-arrivals-gruppe.jpg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -431,6 +431,23 @@
   .win,.momente{background:var(--weiss);}
   .win .win-card{background:var(--beton);}
   .momente-caption{color:var(--schwarz);}
+  /* Hero-Bildwand (Dez 2026): Team groß, Ankunftsfotos klein mit leichtem Blaufilter; Text und Bildwand im goldenen Schnitt */
+  .hero{position:relative;overflow:hidden;}
+  .ank-wall{position:relative;display:grid;gap:0;margin:40px -24px 0;}
+  .ank-wall img{width:100%;height:100%;object-fit:cover;display:block;filter:saturate(.75);}
+  .ank-wall img.tm{filter:none;position:relative;z-index:2;}
+  .ank-wall::after{content:"";position:absolute;inset:0;background:var(--hbo-dunkel);opacity:.2;pointer-events:none;z-index:1;}
+  .ank-m{grid-template-columns:repeat(8,minmax(0,1fr));}
+  .ank-m img{aspect-ratio:1/1;}
+  .ank-d{display:none;}
+  @media(min-width:960px){
+    .hero .wrap>*:not(.ank-wall){max-width:60%;position:relative;z-index:2;}
+    .hero .hero-line1,.hero .hero-line2{font-size:clamp(2.8rem,5vw,5.2rem);}
+    .hero .hero-line2-wrap{min-height:2.25em;}
+    .ank-m{display:none;}
+    .ank-d{display:grid;position:absolute;top:0;right:0;bottom:0;width:38.2vw;margin:0;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(12,minmax(0,1fr));
+      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 20%);mask-image:linear-gradient(to right,transparent 0,#000 20%);}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -505,7 +522,7 @@
     "@type": "Country",
     "name": "DE"
   },
-  "description": "Auszubildende aus dem Ausland für Ihren Betrieb, z. B. in Pflege, Handwerk oder Logistik. Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie."
+  "description": "Azubis finden für Handwerk, Pflege und Logistik: Auszubildende aus dem Ausland mit Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie."
 }
 </script>
 <script type="application/ld+json">
@@ -591,6 +608,14 @@
       "acceptedAnswer": {
         "@type": "Answer",
         "text": "Wir empfehlen unseren Bewerber:innen 12 Jahre Schule. Für manche Berufe, etwa die Pflege, gibt es zusätzlich gesetzliche Mindestanforderungen. Die Zeugnisse prüfen wir vorab."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie finden wir Azubis für unseren Handwerksbetrieb?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Sie nennen uns Beruf, Startzeitpunkt und was Ihnen wichtig ist, zum Beispiel für die Zimmerei oder als Elektroniker. Wir stellen Ihnen passende Kandidat:innen aus Asien vor. Sie führen die Gespräche und entscheiden. Danach übernehmen wir Deutschkurs, Anträge und Ankunft."
       }
     },
     {
@@ -715,8 +740,8 @@
     }
   ],
   "url": "https://pflegekraftvermittlung.com/ausbildung.html",
-  "name": "Azubis aus dem Ausland für Ihren Betrieb | Heinz",
-  "description": "Auszubildende aus dem Ausland für Ihren Betrieb, z. B. in Pflege, Handwerk oder Logistik. Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.",
+  "name": "Azubis aus dem Ausland finden: Handwerk und Pflege | Heinz",
+  "description": "Azubis finden für Handwerk, Pflege und Logistik: Auszubildende aus dem Ausland mit Deutsch auf B2, alle Anträge aus einer Hand, 18 Monate Garantie.",
   "inLanguage": "de-DE",
   "isPartOf": {
     "@id": "https://pflegekraftvermittlung.com/#website"
@@ -803,9 +828,9 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <span class="hero-eyebrow">Ausbildung für Betriebe</span>
+      <span class="hero-eyebrow">Azubis für Handwerk, Pflege und Logistik</span>
       <h1 class="hero-headline">
-        <span class="hero-line1">Auszubildende, die bleiben.</span>
+        <span class="hero-line1">Auszubildende, die&nbsp;bleiben.</span>
       </h1>
       <div class="hero-bar"></div>
       <p class="hero-sub hero-sub--wide">Sie wollen ausbilden, finden aber niemanden? Wir bringen motivierte Auszubildende aus Asien in Ihren Betrieb, zum Beispiel in der Pflege, im Handwerk oder in der Logistik. <strong>Mit Deutsch auf B2-Niveau, allen Anträgen aus einer Hand und Begleitung bis zum Abschluss.</strong></p>
@@ -826,6 +851,8 @@
         <span>30 Jahre Erfahrung im Gesundheitswesen</span>
         <span>400+ vermittelte Pflegefachkräfte</span>
       </div>
+
+      <div class="ank-wall ank-d" aria-hidden="true"><img class="tm" src="images/hero-wand/wand-team-ivo.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:2/4/4/6"><img class="tm" src="images/hero-wand/wand-team-madlen.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:4/7/6/9"><img class="tm" src="images/hero-wand/wand-team-tabeia.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:7/3/9/5"><img class="tm" src="images/hero-wand/wand-team-tanja.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:10/6/12/8"><img src="images/hero-wand/wand-10.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/1"><img src="images/hero-wand/wand-06.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/2"><img src="images/hero-wand/wand-23.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/3"><img src="images/hero-wand/wand-09.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/4"><img src="images/hero-wand/wand-08.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/5"><img src="images/hero-wand/wand-25.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/6"><img src="images/hero-wand/wand-15.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/7"><img src="images/hero-wand/wand-20.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/8"><img src="images/hero-wand/wand-26.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/1"><img src="images/hero-wand/wand-19.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/2"><img src="images/hero-wand/wand-14.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/3"><img src="images/hero-wand/wand-24.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/6"><img src="images/hero-wand/wand-16.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/7"><img src="images/hero-wand/wand-17.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/8"><img src="images/hero-wand/wand-01.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/1"><img src="images/hero-wand/wand-07.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/2"><img src="images/hero-wand/wand-22.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/3"><img src="images/hero-wand/wand-12.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/6"><img src="images/hero-wand/wand-04.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/7"><img src="images/hero-wand/wand-18.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/8"><img src="images/hero-wand/wand-03.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/1"><img src="images/hero-wand/wand-02.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/2"><img src="images/hero-wand/wand-21.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/3"><img src="images/hero-wand/wand-13.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/4"><img src="images/hero-wand/wand-05.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/5"><img src="images/hero-wand/wand-11.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/6"><img src="images/hero-wand/wand-11.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/1"><img src="images/hero-wand/wand-22.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/2"><img src="images/hero-wand/wand-07.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/3"><img src="images/hero-wand/wand-06.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/4"><img src="images/hero-wand/wand-12.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/5"><img src="images/hero-wand/wand-01.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/6"><img src="images/hero-wand/wand-24.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/1"><img src="images/hero-wand/wand-04.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/2"><img src="images/hero-wand/wand-17.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/3"><img src="images/hero-wand/wand-03.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/4"><img src="images/hero-wand/wand-15.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/5"><img src="images/hero-wand/wand-16.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/6"><img src="images/hero-wand/wand-20.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/7"><img src="images/hero-wand/wand-21.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/8"><img src="images/hero-wand/wand-09.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:7/1"><img src="images/hero-wand/wand-25.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:7/2"><img src="images/hero-wand/wand-14.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:7/5"><img src="images/hero-wand/wand-10.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:7/6"><img src="images/hero-wand/wand-05.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:7/7"><img src="images/hero-wand/wand-18.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:7/8"><img src="images/hero-wand/wand-23.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:8/1"><img src="images/hero-wand/wand-08.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:8/2"><img src="images/hero-wand/wand-02.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:8/5"><img src="images/hero-wand/wand-13.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:8/6"><img src="images/hero-wand/wand-26.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:8/7"><img src="images/hero-wand/wand-19.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:8/8"><img src="images/hero-wand/wand-24.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/1"><img src="images/hero-wand/wand-01.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/2"><img src="images/hero-wand/wand-09.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/3"><img src="images/hero-wand/wand-25.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/4"><img src="images/hero-wand/wand-26.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/5"><img src="images/hero-wand/wand-06.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/6"><img src="images/hero-wand/wand-21.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/7"><img src="images/hero-wand/wand-08.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:9/8"><img src="images/hero-wand/wand-05.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:10/1"><img src="images/hero-wand/wand-02.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:10/2"><img src="images/hero-wand/wand-23.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:10/3"><img src="images/hero-wand/wand-17.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:10/4"><img src="images/hero-wand/wand-03.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:10/5"><img src="images/hero-wand/wand-13.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:10/8"><img src="images/hero-wand/wand-04.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:11/1"><img src="images/hero-wand/wand-10.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:11/2"><img src="images/hero-wand/wand-12.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:11/3"><img src="images/hero-wand/wand-19.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:11/4"><img src="images/hero-wand/wand-15.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:11/5"><img src="images/hero-wand/wand-11.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:11/8"><img src="images/hero-wand/wand-14.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/1"><img src="images/hero-wand/wand-18.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/2"><img src="images/hero-wand/wand-22.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/3"><img src="images/hero-wand/wand-16.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/4"><img src="images/hero-wand/wand-07.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/5"><img src="images/hero-wand/wand-20.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/6"><img src="images/hero-wand/wand-09.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/7"><img src="images/hero-wand/wand-13.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:12/8"></div><div class="ank-wall ank-m" aria-hidden="true"><img class="tm" src="images/hero-wand/wand-team-ivo.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:1/2/3/4"><img class="tm" src="images/hero-wand/wand-team-madlen.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:2/6/4/8"><img class="tm" src="images/hero-wand/wand-team-tabeia.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:4/4/6/6"><img class="tm" src="images/hero-wand/wand-team-tanja.webp" width="400" height="400" alt="" loading="lazy" decoding="async" style="grid-area:5/1/7/3"><img src="images/hero-wand/wand-09.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/1"><img src="images/hero-wand/wand-14.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/4"><img src="images/hero-wand/wand-17.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/5"><img src="images/hero-wand/wand-05.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/6"><img src="images/hero-wand/wand-11.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/7"><img src="images/hero-wand/wand-18.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:1/8"><img src="images/hero-wand/wand-07.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/1"><img src="images/hero-wand/wand-04.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/4"><img src="images/hero-wand/wand-16.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/5"><img src="images/hero-wand/wand-20.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:2/8"><img src="images/hero-wand/wand-26.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/1"><img src="images/hero-wand/wand-22.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/2"><img src="images/hero-wand/wand-03.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/3"><img src="images/hero-wand/wand-06.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/4"><img src="images/hero-wand/wand-08.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/5"><img src="images/hero-wand/wand-01.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:3/8"><img src="images/hero-wand/wand-12.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/1"><img src="images/hero-wand/wand-13.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/2"><img src="images/hero-wand/wand-25.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/3"><img src="images/hero-wand/wand-15.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/6"><img src="images/hero-wand/wand-19.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/7"><img src="images/hero-wand/wand-21.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:4/8"><img src="images/hero-wand/wand-10.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/3"><img src="images/hero-wand/wand-23.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/6"><img src="images/hero-wand/wand-24.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/7"><img src="images/hero-wand/wand-02.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:5/8"><img src="images/hero-wand/wand-08.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/3"><img src="images/hero-wand/wand-12.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/4"><img src="images/hero-wand/wand-19.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/5"><img src="images/hero-wand/wand-01.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/6"><img src="images/hero-wand/wand-22.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/7"><img src="images/hero-wand/wand-23.webp" width="240" height="240" alt="" loading="lazy" decoding="async" style="grid-area:6/8"></div>
     </div>
   </section>
 
@@ -921,7 +948,7 @@
         <div class="card">
           <span class="card-label">Zum Beispiel</span>
           <h3>Handwerk</h3>
-          <p class="body-text">Für Handwerksbetriebe, die Nachwuchs suchen, zum Beispiel in der Zimmerei und in weiteren Gewerken. Sie sagen uns, wen Sie brauchen, und wir suchen die passenden Leute.</p>
+          <p class="body-text">Für Handwerksbetriebe, die Nachwuchs suchen, zum Beispiel Auszubildende für die Zimmerei oder Azubis als Elektroniker. Sie sagen uns, wen Sie brauchen, und wir suchen die passenden Leute.</p>
         </div>
         <div class="card">
           <span class="card-label">Zum Beispiel</span>
@@ -1127,6 +1154,10 @@
         <details>
           <summary>Welche Schulbildung bringen die Bewerber:innen mit?</summary>
           <p class="body-text">Wir empfehlen unseren Bewerber:innen 12 Jahre Schule. Für manche Berufe, etwa die Pflege, gibt es zusätzlich gesetzliche Mindestanforderungen. Die Zeugnisse prüfen wir vorab.</p>
+        </details>
+        <details>
+          <summary>Wie finden wir Azubis für unseren Handwerksbetrieb?</summary>
+          <p class="body-text">Sie nennen uns Beruf, Startzeitpunkt und was Ihnen wichtig ist, zum Beispiel für die Zimmerei oder als Elektroniker. Wir stellen Ihnen passende Kandidat:innen aus Asien vor. Sie führen die Gespräche und entscheiden. Danach übernehmen wir Deutschkurs, Anträge und Ankunft.</p>
         </details>
         <details>
           <summary>Für welche Ausbildungsberufe vermitteln Sie?</summary>

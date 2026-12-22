@@ -154,6 +154,12 @@ Für Vergleiche `diff` verwenden. Commit und Push macht immer Ivo.
 - **Bewerbung Fachkräfte:** Ankaadia-Link auf `fuer-fachkraefte.html`.
 - **Neue Seite?** Dann zusätzlich: Eintrag in `sitemap.xml` (mit hreflang), Eintrag in `llms.txt`,
   Menü/Footer-Links prüfen, Blogkarte in `blog.html`/`blog-en.html` bei Artikeln.
+- **Google-Ads-Zielseiten (seit 22.12.2026):** `fuer-einrichtungen`, `physiotherapie`, `ausbildung`, `ueber-uns` und `faq` (DE/EN) haben dieselbe
+  Hero-Bildwand wie die Startseite (`.ank-wall`, Bilder in `images/hero-wand/`). Änderungen an der Bildwand immer auf `index` und diesen Seiten machen.
+  Aktive Ads-Keywords stehen in Titel, kleiner Zeile über der H1 und im Text weiter unten. Die Hero-Überschriften und Hero-Texte bleiben in Heinz-Sprache,
+  nie auf Keywords umschreiben (Entscheidung Ivo, 22.12.2026). Pausierte Keywords nicht verwenden
+  (Stand 22.12.2026: Kfz-Mechatroniker, "Physiotherapeuten finden", "Physiotherapeuten Praxis finden", "Pflegefachkräfte Altenpflege vermitteln").
+  Sprungziele für Anzeigen: `fuer-einrichtungen.html#krankenhaus`, `#pflegeheim`, `#herkunft`, `#ral-guetezeichen`.
 
 ## 6. Pflicht-Checks vor jedem Push
 
