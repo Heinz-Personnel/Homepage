@@ -366,6 +366,16 @@
     .text-photo .side-photo{margin:0;}
     .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
   }
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -518,7 +528,6 @@
   <!-- VERSPRECHEN -->
   <section class="versprechen">
     <div class="wrap">
-      <span class="eyebrow reveal">Everything included</span>
       <h2 class="headline reveal">Language. Relocation. Integration. All from one source.</h2>
       <p class="body-text reveal">We're your full-service agency. Language training, recognition, visa, housing, arriving on the team: we support every step personally. With over 30 years of experience in healthcare. And of course, at no cost to you.</p>
     </div>
@@ -527,7 +536,6 @@
   <!-- ERFOLGSGESCHICHTEN -->
   <section class="erfolge">
     <div class="wrap">
-      <span class="eyebrow reveal">Real success stories</span>
       <h2 class="headline reveal">No AI smiles. This is what it actually looks like.</h2>
 
       <div class="erfolge-grid reveal">
@@ -555,7 +563,6 @@
   <section class="ehrlich">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">No detours</span>
         <h2 class="headline">It won't be easy. But it's worth it.</h2>
         <p class="body-text">Let's be honest. Language training especially takes time, discipline and stamina. Anyone who tells you otherwise is promising too much.</p>
         <p class="body-text">But it's worth it. <strong>You walk this path together with us, from your first vocabulary word to everyday work, and beyond.</strong></p>
@@ -567,7 +574,6 @@
   <section class="kompass" id="kompass">
     <div class="wrap">
       <div class="reveal">
-        <span class="kompass-tag">For trainees</span>
         <span class="eyebrow">No qualification yet?</span>
         <h2 class="headline">Then vocational training is your path.</h2>
         <p class="body-text kompass-lead">Alongside qualified nurses, we also support trainees on their way to Germany.</p>
@@ -585,7 +591,6 @@
       <div class="text-photo">
       <div>
       <div class="section-head reveal">
-        <span class="eyebrow">Your Path</span>
         <h2 class="headline">Step by step to Germany.</h2>
       </div>
 
@@ -674,7 +679,6 @@
   <section class="vertrauen">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Independently verified transparency and fairness</span>
         <h2 class="headline">RAL quality seal. Fair recruitment.</h2>
         <p class="body-text">We hold the RAL quality seal "Faire Anwerbung Pflege Deutschland" and are a member of the Bundesverband Internationale Fachkräftegewinnung (bvifg). <strong>Independently audited, fair recruitment standards.</strong> Verifiable by you. With a clear complaints process if something doesn't go as planned.</p>
         <a href="beschwerdeformular-en.html" class="btn">Complaints form</a>
@@ -694,7 +698,6 @@
   <section class="team">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Your points of contact</span>
         <h2 class="headline">Personal. Reachable.</h2>
         <p class="body-text">No ticket numbers. No call transfers. With us, you talk to the people who actually manage your integration.</p>
       </div>
@@ -732,7 +735,6 @@
   <section class="links-section">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">For your planning</span>
         <h2 class="headline">Important links.</h2>
       </div>
 

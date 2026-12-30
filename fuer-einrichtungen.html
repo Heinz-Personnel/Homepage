@@ -403,6 +403,16 @@
   .haus-card .body-text + .body-text{margin-top:12px;}
   .haus-card a{text-underline-offset:3px;}
   .warum{background:var(--weiss);}
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -598,7 +608,6 @@
   <!-- KENNZAHLEN -->
   <section class="kennzahlen">
     <div class="wrap">
-      <span class="eyebrow reveal">Fakten</span>
       <h2 class="headline reveal">Diese Zahlen bleiben.</h2>
 
       <div class="kz-grid">
@@ -627,7 +636,6 @@
   <!-- IHR HAUS -->
   <section class="haus" id="ihr-haus">
     <div class="wrap">
-      <span class="eyebrow reveal">Ihr Haus</span>
       <h2 class="headline reveal">Pflegefachkräfte finden. Und behalten.</h2>
       <div class="haus-grid reveal">
         <div class="haus-card" id="krankenhaus">
@@ -658,7 +666,6 @@
     <div class="wrap">
       <div class="photo-grid">
         <div class="reveal">
-        <span class="eyebrow">Warum wir</span>
         <h2 class="headline">Wir tragen das Risiko. Nicht Sie.</h2>
         <p class="body-text">Über 30 Jahre Erfahrung im Gesundheitswesen. Seit 2018 fokussiert auf internationale Pflegefachkräfte, mit besonderer Erfahrung in Berlin, Brandenburg und Hessen. Wir kennen die Anerkennungsverfahren der jeweiligen Landesbehörden. Die Sprachschulen. Und die Menschen, die am Ende den Unterschied machen.</p>
         <p class="body-text">Das Ergebnis ist kein Zufall. Es ist ein System, entwickelt aus Erfahrung und wissenschaftlichen Erkenntnissen. <strong>92% unserer vermittelten Fachkräfte bleiben länger als drei Jahre.</strong> Weil wir vom ersten Gespräch an auf Bindung setzen.</p>
@@ -671,7 +678,6 @@
   <!-- VERGLEICH -->
   <section class="vergleich">
     <div class="wrap">
-      <span class="eyebrow reveal">Der Unterschied</span>
       <h2 class="headline reveal">Warum wir statt Zeitarbeit oder Social-Media-Recruiting?</h2>
 
       <div class="vgl-grid reveal">
@@ -696,7 +702,6 @@
   <section class="ehrlich">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Ohne Umschweife</span>
         <h2 class="headline">Wir übernehmen die Komplexität. Sie übernehmen Ihre Einrichtung.</h2>
         <p class="body-text">Seien wir ehrlich. Bürokratie. Anerkennungsverfahren. Sprachbarrieren. Wartezeiten bei Behörden. Der Weg zu einer internationalen Pflegefachkraft ist kein Selbstläufer. Wer Ihnen etwas anderes erzählt, verkauft Ihnen ein Märchen.</p>
         <p class="body-text">Aber genau das ist unser Job. <strong>Wir kennen jede Hürde, weil wir sie seit 2018 hundertfach genommen haben.</strong></p>
@@ -709,12 +714,11 @@
     <div class="wrap">
       <div class="photo-grid">
         <div><div class="section-head reveal">
-        <span class="eyebrow">Ablauf</span>
         <h2 class="headline">Unser Prozess. Aus Ihrer Sicht.</h2>
       </div>
 
       <p class="body-text reveal">6 Monate bis zum ersten Arbeitstag, im Schnitt. Möglich, weil hinter jedem Profil bei uns eine Geschichte steht: geprüfte Qualifikation, erlerntes und geprüftes Deutsch, geklärte Erwartungen. Wir stellen die Person vor, die wirklich zu Ihnen und Ihrer Station passt.</p></div>
-        <figure class="section-photo reveal"><picture><source srcset="images/heinz-willkommen-ber-ivo.webp" type="image/webp"><img width="1000" height="1250" src="images/heinz-willkommen-ber-ivo.jpg" alt="Ivo Straßenburg begrüßt eine neue Pflegefachkraft am Flughafen BER" loading="lazy"></picture><figcaption>Der Moment, auf den alle hinarbeiten: Ankunft in Berlin.</figcaption></figure>
+        <figure class="section-photo reveal"><picture><source srcset="images/heinz-willkommen-ber-ivo.webp" type="image/webp"><img width="1000" height="1170" src="images/heinz-willkommen-ber-ivo.jpg" alt="Ivo Straßenburg begrüßt eine neue Pflegefachkraft am Flughafen BER" loading="lazy"></picture><figcaption>Der Moment, auf den alle hinarbeiten: Ankunft in Berlin.</figcaption></figure>
       </div>
 
       <div class="route reveal">
@@ -801,7 +805,6 @@
   <section class="heinz" id="heinz-modell">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Unser System</span>
         <h2 class="headline">Kein Zufall. Ein System.</h2>
       </div>
       <p class="body-text reveal">Wir verlassen uns nicht auf Glück. Unser Integrationsmodell heißt HEINZ. Entwickelt mit Student:innen und Professor:innen der Leuphana Universität. Geschärft durch unsere Erfahrung seit 2018. Fünf Erfolgsfaktoren entscheiden, ob eine Integration wirklich hält.</p>

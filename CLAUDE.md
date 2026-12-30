@@ -50,6 +50,8 @@ Für Vergleiche `diff` verwenden. Commit und Push macht immer Ivo.
   Fließtext normal, Buttons und Formular-Beschriftungen halbfett, in normaler Schreibweise (keine Großbuchstaben,
   kein Sperrsatz). Über einer Kasten-Überschrift keine zusätzliche kleine Großbuchstaben-Zeile, die dasselbe sagt.
   Links im Text normal unterstrichen, nicht fett.
+- **Keine Kicker-Zeilen** (kleine gesperrte Großbuchstaben) über Überschriften (Entscheidung Ivo, 30.12.2026). Nur wenn eine
+  Zeile echte Information trägt (z. B. Referenz, Garantie, Report), bleibt sie, in normaler Schreibweise.
 - **Niemals Schwarz auf Blau**, auch nicht im Hover-Zustand: keine schwarze Schrift, kein schwarzer Rahmen und
   kein schwarzer Button auf blauen Flächen. Auf Blau gilt: weißer Button mit dunkelblauer Schrift, Hover
   transparent mit weißer Schrift und weißem Rahmen (oder umgekehrt). Bei jeder Änderung auch `:hover` prüfen.

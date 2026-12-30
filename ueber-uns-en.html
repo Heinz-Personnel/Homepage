@@ -294,6 +294,16 @@
     .ank-d{display:grid;position:absolute;top:0;right:0;bottom:0;width:38.2vw;margin:0;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(12,minmax(0,1fr));
       -webkit-mask-image:linear-gradient(to right,transparent 0,#000 20%);mask-image:linear-gradient(to right,transparent 0,#000 20%);}
   }
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -423,7 +433,6 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <span class="hero-eyebrow">People at the center</span>
       <h1 class="hero-headline">
         <span class="hero-line1">Real people. Honest stories.</span>
       </h1>
@@ -446,7 +455,6 @@
   <section class="team" id="team">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">A lean, efficient team</span>
         <h2 class="headline">Fast. Personal. Reachable.</h2>
         <p class="body-text">Short internal paths make us fast. Modern technology makes us efficient, so we can focus personally on what matters: the people.</p>
       </div>
@@ -502,7 +510,6 @@
   <section class="warum">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Why we do this</span>
         <h2 class="headline">Everyone talks about the nursing shortage. We solve it. With heart and expertise.</h2>
         <p class="body-text">Since 2018, we've placed international nursing professionals with German hospitals and care organizations. 400+ placements. What matters most to us is what happens afterward.</p>
         <p class="body-text">Integration isn't a one-way street. International colleagues and existing teams both have to actively meet in the middle, with expectations discussed openly before misunderstandings arise. That's why we support professionals and organizations together, for as long as it takes. <strong>92% of our placements stay longer than three years.</strong> Not out of luck, but because an employment contract turns into a real, long-term partnership.</p>
@@ -518,7 +525,6 @@
   <!-- ECHTE MOMENTE -->
   <section class="momente">
     <div class="wrap">
-      <span class="eyebrow reveal">Real moments</span>
       <h2 class="headline reveal">No stock photos. This is what our work really looks like.</h2>
 
       <div class="momente-grid reveal">
@@ -554,7 +560,6 @@
   <section class="presse">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Press &amp; Recognition</span>
         <h2 class="headline">What others write about us.</h2>
       </div>
 

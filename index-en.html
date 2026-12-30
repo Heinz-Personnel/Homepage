@@ -625,6 +625,16 @@
 
   .prozess .body-text{margin-bottom:0;}
   .prozess .photo-grid{margin-bottom:56px;}
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -769,7 +779,6 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <span class="hero-eyebrow">Heinz Personnel Solutions</span>
 
       <h1 class="hero-headline">
         <span class="hero-line1" id="line1">We solve:</span>
@@ -804,7 +813,6 @@
   <section class="problem">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">The Problem</span>
         <h2 class="headline">The nursing shortage is getting worse. We solve it internationally.</h2>
         <p class="body-text">Open positions nobody fills. Colleagues at their limit. Patient care that still has to run.</p>
         <p class="body-text"><strong>690,000</strong> missing nursing professionals by 2049, according to Germany's Federal Statistical Office.</p>
@@ -816,7 +824,6 @@
   <!-- BEWEIS -->
   <section class="beweis">
     <div class="wrap">
-      <span class="eyebrow reveal">Results</span>
       <h2 class="headline reveal">Proof. Not promises.</h2>
 
       <div class="beweis-grid">
@@ -852,7 +859,6 @@
   <section class="ral">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Certification</span>
         <h2 class="headline">RAL quality certified. Full stop.</h2>
         <p class="body-text">Fair recruitment isn't decoration for us. It's the minimum requirement. From the first application to integration in the team. Certified for the recruitment of qualified nurses under the quality seal "Faire Anwerbung Pflege Deutschland" by GAPA, member of the <a href="https://www.bvifg.de/" target="_blank" rel="noopener">Bundesverband Internationale Fachkräftegewinnung (bvifg)</a>. Both bodies check how we actually work.</p>
       </div>
@@ -876,7 +882,6 @@
       <div class="photo-grid">
       <div>
       <div class="section-head reveal">
-        <span class="eyebrow">Process</span>
         <h2 class="headline">Our process. Predictable, not endless.</h2>
       </div>
 
@@ -937,7 +942,6 @@
   <!-- FAIR / TRIPLE WIN -->
   <section class="win">
     <div class="wrap">
-      <span class="eyebrow reveal">Why us</span>
       <h2 class="headline reveal">Fair for everyone involved.</h2>
 
       <div class="win-grid reveal">
@@ -961,7 +965,6 @@
   <section class="heinz">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Integration</span>
         <h2 class="headline">Not luck. A system.</h2>
       </div>
       <p class="body-text reveal">We don't rely on luck. Our integration model has a name: HEINZ. Developed with students and professors from Leuphana University. Sharpened by our experience since 2018.</p>
@@ -1008,7 +1011,6 @@
         <picture><source srcset="images/ankunft-flughafen.webp" type="image/webp"><img width="1400" height="1049" src="images/ankunft-flughafen.jpg" alt="Arrival of a new group at the airport, welcomed by our team" loading="lazy"></picture>
       </div>
       <div class="ankunft-text reveal">
-        <span class="eyebrow">What this looks like in practice</span>
         <h2 class="headline">A familiar face is waiting at the gate.</h2>
         <p class="body-text">Arrival is a personal moment for us. When a new group lands, a familiar team member is standing at the gate.</p>
         <p class="body-text">Our team accompanies our professionals from the first meeting, through language learning, arrival, all the way to real integration. Always the same person. Never a rotating cast.</p>
@@ -1022,7 +1024,6 @@
   <section class="azubi-teaser">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Vocational training</span>
         <h2 class="headline">Trainees from abroad for your company.</h2>
         <p class="body-text">Alongside qualified nurses, we also place trainees from Asia in many occupations: for example in care, skilled trades, logistics or office jobs. We organise the German course up to B2, take care of the visa and arrival, and support them until they qualify. It is free of charge for the trainees.</p>
         <div class="hero-actions">
@@ -1039,7 +1040,6 @@
   <section class="partner">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Network</span>
         <h2 class="headline">We work. Not alone.</h2>
       </div>
 
@@ -1092,7 +1092,6 @@
   <section class="team">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">A lean, efficient team</span>
         <h2 class="headline">Fast. Personal. Reachable.</h2>
         <p class="body-text">Short internal paths make us fast. Skilled team members make us strong. The latest technology makes us efficient. That gives us time to focus on what matters most: the people.</p>
       </div>
@@ -1146,7 +1145,6 @@
   <section class="insights" id="insights">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Insights</span>
         <h2 class="headline">We combine practical experience with sound research.</h2>
       </div>
 

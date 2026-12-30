@@ -635,6 +635,16 @@
 
   .prozess .body-text{margin-bottom:0;}
   .prozess .photo-grid{margin-bottom:56px;}
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -792,7 +802,6 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <span class="hero-eyebrow">Heinz Personnel Solutions</span>
 
       <h1 class="hero-headline">
         <span class="hero-line1" id="line1">Wir lösen:</span>
@@ -827,7 +836,6 @@
   <section class="problem">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Das Problem</span>
         <h2 class="headline">Der Fachkräftemangel spitzt sich zu. Wir lösen ihn international.</h2>
         <p class="body-text">Freie Stellen, die niemand besetzt. Kolleginnen am Limit. Patientenversorgung, die trotzdem laufen muss.</p>
         <p class="body-text"><strong>690.000</strong> fehlende Pflegekräfte bis 2049, sagt das Statistische Bundesamt.</p>
@@ -839,7 +847,6 @@
   <!-- BEWEIS -->
   <section class="beweis">
     <div class="wrap">
-      <span class="eyebrow reveal">Ergebnisse</span>
       <h2 class="headline reveal">Beweisen. Nicht versprechen.</h2>
 
       <div class="beweis-grid">
@@ -865,7 +872,7 @@
         <div><dt>neue Pflegefachkräfte pro Jahr</dt><dd>5 bis 10</dd></div>
       </dl>
       <figure class="zitat-body reveal">
-        <span class="eyebrow">Referenz · Sana Kliniken Berlin-Brandenburg</span>
+        <span class="eyebrow">Referenz: Sana Kliniken Berlin-Brandenburg</span>
         <span class="zitat-mark" aria-hidden="true">„</span>
         <blockquote id="zitat-sana"><p class="zitat-text">Seit fast 8&nbsp;Jahren verbindet uns eine erfolgreiche Zusammenarbeit mit Heinz. Über die Jahre ist daraus eine vertrauensvolle Partnerschaft entstanden, auf die wir gerne zurückblicken.</p></blockquote>
         <figcaption class="zitat-who">Cathrin Stransky<span>Pflegedirektorin, Sana Klinikum Lichtenberg</span></figcaption>
@@ -878,7 +885,6 @@
   <section class="ral">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Zertifizierung</span>
         <h2 class="headline">RAL-gütezertifiziert. Punkt.</h2>
         <p class="body-text">Faire Anwerbung ist bei uns kein Dekor. Sie ist die Mindestanforderung. Von der ersten Bewerbung bis zur Integration im Team. Für die Anwerbung von Pflegefachkräften zertifiziert nach dem Gütezeichen „Faire Anwerbung Pflege Deutschland" der GAPA, Mitglied im <a href="https://www.bvifg.de/" target="_blank" rel="noopener">Bundesverband Internationale Fachkräftegewinnung (bvifg)</a>. Beide prüfen, wie wir wirklich arbeiten.</p>
       </div>
@@ -902,7 +908,6 @@
       <div class="photo-grid">
       <div>
       <div class="section-head reveal">
-        <span class="eyebrow">Ablauf</span>
         <h2 class="headline">Unser Prozess. Planbar statt endlos.</h2>
       </div>
 
@@ -963,7 +968,6 @@
   <!-- FAIR / TRIPLE WIN -->
   <section class="win">
     <div class="wrap">
-      <span class="eyebrow reveal">Warum wir</span>
       <h2 class="headline reveal">Fair für alle Seiten.</h2>
 
       <div class="win-grid reveal">
@@ -987,7 +991,6 @@
   <section class="heinz">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Integration</span>
         <h2 class="headline">Kein Zufall. Ein System.</h2>
       </div>
       <p class="body-text reveal">Wir verlassen uns nicht auf Glück. Unser Integrationsmodell hat einen Namen: HEINZ. Entwickelt mit Student:innen und Professor:innen der Leuphana Universität. Geschärft durch unsere Erfahrung seit 2018.</p>
@@ -1034,7 +1037,6 @@
         <picture><source srcset="images/ankunft-flughafen.webp" type="image/webp"><img width="1400" height="1049" src="images/ankunft-flughafen.jpg" alt="Ankunft einer neuen Gruppe am Flughafen, empfangen von unserem Team" loading="lazy"></picture>
       </div>
       <div class="ankunft-text reveal">
-        <span class="eyebrow">So sieht das in der Praxis aus</span>
         <h2 class="headline">Ein vertrautes Gesicht wartet am Gate.</h2>
         <p class="body-text">Ankunft ist für uns ein persönlicher Moment. Wenn eine neue Gruppe landet, steht ein bekanntes Teammitglied am Gate.</p>
         <p class="body-text">Unser Team begleitet unsere Fachkräfte vom ersten Kennenlernen, über den Spracherwerb, die Ankunft bis zur echten Integration. Immer dieselbe Person. Nie wechselnde Gesichter.</p>
@@ -1048,7 +1050,6 @@
   <section class="azubi-teaser">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Ausbildung</span>
         <h2 class="headline">Azubis aus dem Ausland für Ihren Betrieb.</h2>
         <p class="body-text">Neben Pflegefachkräften vermitteln wir auch Auszubildende aus Asien, in vielen Berufen: zum Beispiel in Pflege, Handwerk, Logistik oder im Büro. Wir organisieren den Deutschkurs bis B2, kümmern uns um Visum und Ankommen und begleiten bis zum Abschluss. Für die Auszubildenden ist das kostenfrei.</p>
         <div class="hero-actions">
@@ -1065,7 +1066,6 @@
   <section class="partner">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Netzwerk</span>
         <h2 class="headline">Wir arbeiten. Nicht allein.</h2>
       </div>
 
@@ -1118,7 +1118,6 @@
   <section class="team">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Ein schlankes, effizientes Team</span>
         <h2 class="headline">Schnell. Persönlich. Ansprechbar.</h2>
         <p class="body-text">Kurze Abstimmungswege machen uns schnell. Kompetente Teammitglieder machen uns stark. Der Einsatz neuester Technik macht uns effizient. So haben wir Zeit, uns auf die menschlichen Themen zu konzentrieren.</p>
       </div>
@@ -1172,7 +1171,6 @@
   <section class="insights" id="insights">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Hintergründe</span>
         <h2 class="headline">Wir verbinden Praxiserfahrung mit fundierter Wissenschaft.</h2>
       </div>
 

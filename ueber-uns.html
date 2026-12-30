@@ -293,6 +293,16 @@
     .ank-d{display:grid;position:absolute;top:0;right:0;bottom:0;width:38.2vw;margin:0;grid-template-columns:repeat(8,minmax(0,1fr));grid-template-rows:repeat(12,minmax(0,1fr));
       -webkit-mask-image:linear-gradient(to right,transparent 0,#000 20%);mask-image:linear-gradient(to right,transparent 0,#000 20%);}
   }
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -457,7 +467,6 @@
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <span class="hero-eyebrow">Menschen im Mittelpunkt</span>
       <h1 class="hero-headline">
         <span class="hero-line1">Echte Menschen. Ehrliche Geschichten.</span>
       </h1>
@@ -480,7 +489,6 @@
   <section class="team" id="team">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Ein schlankes, effizientes Team</span>
         <h2 class="headline">Schnell. Persönlich. Ansprechbar.</h2>
         <p class="body-text">Kurze Abstimmungswege machen uns schnell. Der Einsatz neuester Technik macht uns effizient, damit wir uns persönlich um die menschlichen Themen kümmern können.</p>
       </div>
@@ -536,7 +544,6 @@
   <section class="warum">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Warum wir das tun</span>
         <h2 class="headline">Alle reden über den Fachkräftemangel. Wir lösen ihn. Mit Herz und Expertise.</h2>
         <p class="body-text">Seit 2018 vermitteln wir internationale Pflegefachkräfte an deutsche Kliniken und Pflegeeinrichtungen. 400+ Vermittlungen. Für uns zählt vor allem, was danach passiert.</p>
         <p class="body-text">Integration ist keine Einbahnstraße. Internationale Kolleg:innen und bestehende Teams müssen aktiv aufeinander zugehen, mit offen besprochenen Erwartungen, bevor Missverständnisse entstehen. Deshalb begleiten wir Fachkräfte und Einrichtungen gemeinsam, so lange es dauert. <strong>92 % unserer Vermittlungen bleiben länger als drei Jahre.</strong> Nicht aus Glück, sondern weil aus einem Arbeitsvertrag eine echte, langfristige Zusammenarbeit wird.</p>
@@ -552,7 +559,6 @@
   <!-- ECHTE MOMENTE -->
   <section class="momente">
     <div class="wrap">
-      <span class="eyebrow reveal">Echte Momente</span>
       <h2 class="headline reveal">Keine Stockfotos. So sieht unsere Arbeit wirklich aus.</h2>
 
       <div class="momente-grid reveal">
@@ -588,7 +594,6 @@
   <section class="presse">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Presse &amp; Anerkennung</span>
         <h2 class="headline">Was andere über uns schreiben.</h2>
       </div>
 

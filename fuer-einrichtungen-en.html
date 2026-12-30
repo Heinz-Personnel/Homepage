@@ -404,6 +404,16 @@
   .haus-card .body-text + .body-text{margin-top:12px;}
   .haus-card a{text-underline-offset:3px;}
   .warum{background:var(--weiss);}
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -564,7 +574,6 @@
   <!-- KENNZAHLEN -->
   <section class="kennzahlen">
     <div class="wrap">
-      <span class="eyebrow reveal">Facts</span>
       <h2 class="headline reveal">These numbers stay.</h2>
 
       <div class="kz-grid">
@@ -593,7 +602,6 @@
   <!-- IHR HAUS -->
   <section class="haus" id="ihr-haus">
     <div class="wrap">
-      <span class="eyebrow reveal">Your organization</span>
       <h2 class="headline reveal">Find nurses. And keep them.</h2>
       <div class="haus-grid reveal">
         <div class="haus-card" id="krankenhaus">
@@ -624,7 +632,6 @@
     <div class="wrap">
       <div class="photo-grid">
         <div class="reveal">
-        <span class="eyebrow">Why us</span>
         <h2 class="headline">We carry the risk. Not you.</h2>
         <p class="body-text">Over 30 years of experience in healthcare. Focused on international nursing professionals since 2018, with particular experience in Berlin, Brandenburg and Hesse. We know the recognition procedures of the respective state authorities. The language schools. And the people who make the real difference in the end.</p>
         <p class="body-text">The result isn't luck. It's a system, built from experience and academic research. <strong>92% of the professionals we place stay longer than three years.</strong> Because we work toward retention from the very first conversation.</p>
@@ -637,7 +644,6 @@
   <!-- VERGLEICH -->
   <section class="vergleich">
     <div class="wrap">
-      <span class="eyebrow reveal">The Difference</span>
       <h2 class="headline reveal">Why us instead of temp staffing or social media recruiting?</h2>
 
       <div class="vgl-grid reveal">
@@ -662,7 +668,6 @@
   <section class="ehrlich">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">No detours</span>
         <h2 class="headline">We take on the complexity. You take care of your organization.</h2>
         <p class="body-text">Let's be honest. Red tape. Recognition procedures. Language barriers. Waiting times at government offices. The path to an international nursing professional doesn't run itself. Anyone who tells you otherwise is selling you a fairy tale.</p>
         <p class="body-text"><strong>We know every hurdle, because we've cleared it hundreds of times since 2018.</strong></p>
@@ -675,12 +680,11 @@
     <div class="wrap">
       <div class="photo-grid">
         <div><div class="section-head reveal">
-        <span class="eyebrow">Process</span>
         <h2 class="headline">Our process. From your point of view.</h2>
       </div>
 
       <p class="body-text reveal">6 months to the first working day, on average. Possible because behind every profile with us stands a story: verified qualifications, learned and tested German, clarified expectations. We introduce the person who really fits you and your ward.</p></div>
-        <figure class="section-photo reveal"><picture><source srcset="images/heinz-willkommen-ber-ivo.webp" type="image/webp"><img width="1000" height="1250" src="images/heinz-willkommen-ber-ivo.jpg" alt="Ivo Strassenburg welcomes a new nurse at Berlin BER airport" loading="lazy"></picture><figcaption>The moment everyone works towards: arrival in Berlin.</figcaption></figure>
+        <figure class="section-photo reveal"><picture><source srcset="images/heinz-willkommen-ber-ivo.webp" type="image/webp"><img width="1000" height="1170" src="images/heinz-willkommen-ber-ivo.jpg" alt="Ivo Strassenburg welcomes a new nurse at Berlin BER airport" loading="lazy"></picture><figcaption>The moment everyone works towards: arrival in Berlin.</figcaption></figure>
       </div>
 
       <div class="route reveal">
@@ -767,7 +771,6 @@
   <section class="heinz" id="heinz-modell">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Integration</span>
         <h2 class="headline">Not luck. A system.</h2>
       </div>
       <p class="body-text reveal">We don't rely on luck. Our integration model is called HEINZ. Developed with students and professors from Leuphana University. Sharpened by our experience since 2018. Five success factors decide whether an integration really lasts.</p>

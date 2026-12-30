@@ -365,6 +365,16 @@
     .text-photo .side-photo{margin:0;}
     .text-photo .side-photo img{aspect-ratio:4/3;object-fit:cover;}
   }
+
+  /* Dez 2026: keine gesperrten Großbuchstaben-Zeilen */
+  .eyebrow,.hero-eyebrow,.phone-box .phone-label,.vgl-card-label,.promise-certs-label,.team-info .role,.tag{text-transform:none;letter-spacing:0;}
+  .eyebrow,.hero-eyebrow{font-size:.95rem;}
+  /* Dez 2026: RAL-Siegel am Handy klein neben dem Text */
+  @media(max-width:639px){
+    .hero-cert-row{flex-wrap:nowrap;align-items:flex-start;gap:14px;}
+    .hero-cert-row img{height:96px;padding:5px;}
+    .hero-cert-text{min-width:0;}
+  }
 </style>
 <script type="application/ld+json">
 {
@@ -552,7 +562,6 @@
   <!-- VERSPRECHEN -->
   <section class="versprechen">
     <div class="wrap">
-      <span class="eyebrow reveal">Alles inklusive</span>
       <h2 class="headline reveal">Sprache. Umzug. Integration. Alles aus einer Hand.</h2>
       <p class="body-text reveal">Wir sind Ihre Full-Service-Agentur. Sprachausbildung, Anerkennung, Visum, Wohnung, Ankommen im Team: wir begleiten jeden Schritt persönlich. Mit über 30 Jahren Erfahrung im Gesundheitswesen. Und selbstverständlich ohne Kosten für Sie.</p>
     </div>
@@ -561,7 +570,6 @@
   <!-- ERFOLGSGESCHICHTEN -->
   <section class="erfolge">
     <div class="wrap">
-      <span class="eyebrow reveal">Echte Erfolgsgeschichten</span>
       <h2 class="headline reveal">Kein KI-Lächeln. So sieht es wirklich aus.</h2>
 
       <div class="erfolge-grid reveal">
@@ -589,7 +597,6 @@
   <section class="ehrlich">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Ohne Umschweife</span>
         <h2 class="headline">Einfach wird es nicht. Aber es lohnt sich.</h2>
         <p class="body-text">Seien wir ehrlich. Besonders die Sprachausbildung braucht Zeit, Disziplin und einen langen Atem. Wer Ihnen etwas anderes erzählt, verspricht zu viel.</p>
         <p class="body-text">Aber es lohnt sich. <strong>Sie gehen diesen Weg gemeinsam mit uns, von der ersten Vokabel bis zum Arbeitsalltag, und darüber hinaus.</strong></p>
@@ -601,7 +608,6 @@
   <section class="kompass" id="kompass">
     <div class="wrap">
       <div class="reveal">
-        <span class="kompass-tag">Für Auszubildende</span>
         <span class="eyebrow">Noch ohne Abschluss?</span>
         <h2 class="headline">Dann ist eine Ausbildung Ihr Weg.</h2>
         <p class="body-text kompass-lead">Neben Pflegefachkräften begleiten wir auch Auszubildende nach Deutschland.</p>
@@ -619,7 +625,6 @@
       <div class="text-photo">
       <div>
       <div class="section-head reveal">
-        <span class="eyebrow">Ihr Weg</span>
         <h2 class="headline">Schritt für Schritt nach Deutschland.</h2>
       </div>
 
@@ -708,7 +713,6 @@
   <section class="vertrauen">
     <div class="wrap">
       <div class="reveal">
-        <span class="eyebrow">Geprüfte Transparenz und Fairness</span>
         <h2 class="headline">RAL-Gütezeichen. Faire Anwerbung.</h2>
         <p class="body-text">Wir tragen das RAL-Gütezeichen „Faire Anwerbung Pflege Deutschland" und sind Mitglied im Bundesverband Internationale Fachkräftegewinnung (bvifg). <strong>Unabhängig geprüfte, faire Anwerbungsstandards.</strong> Für Sie überprüfbar. Mit einem klaren Beschwerdeweg, falls einmal etwas nicht nach Plan läuft.</p>
         <a href="beschwerdeformular.html" class="btn">Beschwerdeformular</a>
@@ -728,7 +732,6 @@
   <section class="team">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Ihre Ansprechpartnerinnen</span>
         <h2 class="headline">Persönlich. Ansprechbar.</h2>
         <p class="body-text">Keine Nummer ziehen. Keine Weiterleitung. Bei uns sprechen Sie mit den Menschen, die Ihre Integration tatsächlich betreut.</p>
       </div>
@@ -766,7 +769,6 @@
   <section class="links-section">
     <div class="wrap">
       <div class="section-head reveal">
-        <span class="eyebrow">Für Ihre Planung</span>
         <h2 class="headline">Wichtige Links.</h2>
       </div>
 
